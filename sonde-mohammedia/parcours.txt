@@ -1,0 +1,53 @@
+
+## Parcours principal (téléphone)
+OK  — accueil : titre principal visible immédiatement (pas d’écran de lancement)
+OK  — accueil : recherche centrale par ville
+OK  — accueil : villes couvertes listées
+OK  — recherche instantanée : « Sal » propose Salé
+ÉCHEC — Parcours principal (téléphone) : locator.waitFor: Timeout 20000ms exceeded.
+
+## Lien partagé et géolocalisation acceptée
+ÉCHEC — Lien partagé et géolocalisation acceptée : locator.waitFor: Timeout 20000ms exceeded.
+
+## Géolocalisation refusée
+OK  — message explicite (« L’accès à votre position est bloqué pour ce site.
+
+Ordinateur : cliquez sur l’icône à gauche de l’ad »)
+
+## Cliniques et hôpitaux
+OK  — espace Cliniques : adresse ?espace=sante
+OK  — cliniques Rabat : « 39 établissements »
+OK  — cliniques : aucun établissement « de garde » sans source officielle
+OK  — cliniques Errachidia : hôpital public de la liste du ministère proposé
+
+## Pages statiques et référencement
+OK  — page /pharmacie-de-garde/rabat/ servie
+OK  — page Rabat : titre H1 sans JavaScript
+OK  — page Rabat : 10 garde(s) lisibles sans JavaScript
+OK  — page Rabat : balise canonical
+OK  — page Rabat : données structurées (fil d’Ariane, liste)
+OK  — page /villes/ : servie, un seul H1
+OK  — page /urgences/ : servie, un seul H1
+OK  — page /comment-ca-marche/ : servie, un seul H1
+OK  — page /faq/ : servie, un seul H1
+OK  — page /contact/ : servie, un seul H1
+OK  — page /confidentialite/ : servie, un seul H1
+OK  — page /mentions-legales/ : servie, un seul H1
+OK  — page /cliniques-hopitaux/rabat-sale-temara/ : servie, un seul H1
+OK  — sitemap.xml : pages de ville, aucune URL de recherche
+OK  — robots.txt : déclare le sitemap
+OK  — index.html : URL canonique absolue
+OK  — index.html : contenu lisible sans JavaScript
+
+## Accessibilité de base
+OK  — éléments interactifs sans nom accessible : 0
+OK  — clavier : lien d’évitement en premier
+
+## Urgence, WhatsApp et arabe
+OK  — urgence : bouton visible, 141 et 15 composables
+ÉCHEC — Urgence, WhatsApp et arabe : locator.click: Timeout 30000ms exceeded.
+
+## Ordinateur
+ÉCHEC — Ordinateur : locator.click: Timeout 30000ms exceeded.
+
+4 vérification(s) en échec

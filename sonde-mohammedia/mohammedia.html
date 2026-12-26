@@ -1,0 +1,728 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head><script>(function(w,d){var started=false,events=['keydown','mousedown','mousemove','touchstart','wheel','scroll'],o={passive:true};
+function start(){if(started)return;
+if(d.readyState==='loading'){d.addEventListener('DOMContentLoaded',start);return;}
+started=true;events.forEach(function(e){w.removeEventListener(e,start,o);});
+var loaded={};Array.prototype.forEach.call(d.querySelectorAll('script[data-delay]'),function(old){
+var src=old.getAttribute('data-delay-src');if(!src||loaded[src]){old.parentNode.removeChild(old);return;}
+loaded[src]=true;var s=d.createElement('script');
+Array.prototype.forEach.call(old.attributes,function(a){if(['type','data-delay','data-delay-src'].indexOf(a.name)<0)s.setAttribute(a.name,a.value);});
+s.async=true;s.src=src;old.parentNode.replaceChild(s,old);});}
+events.forEach(function(e){w.addEventListener(e,start,o);});
+w.addEventListener('load',function(){setTimeout(start,15000);});})(window,document);</script>
+<meta charset="utf-8">
+<title>Pharmacie de garde Mohammedia - Aujourd'hui Samedi 26 Décembre 2026</title>
+<meta name="description" content="Pharmacies de garde &agrave; Mohammedia aujourd'hui, permanence mise à jour en temps réel. Localiser la pharmacie la plus proche">
+<link href="/templates/ag/css/style.css?v=1797629623" rel="stylesheet" type="text/css">
+<link href="https://fonts.googleapis.com/css?family=Open+Sans:400,600,700&amp;display=swap" rel="stylesheet" type="text/css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#ffffff">
+<meta name="format-detection" content="telephone=no">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="/templates/ag/images/ag-mark.svg">
+<link rel="apple-touch-icon" href="/templates/ag/images/apple-touch-icon.png">
+<link rel="manifest" href="/manifest.json">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Annuaire Gratuit">
+<script>(function(d){var c=d.documentElement;c.className+=' ag-js';if(/(?:^|;\s*)ag_m=1(?:;|$)/.test(d.cookie)){c.className+=' ag-member';}})(document);</script>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://stackpath.bootstrapcdn.com" crossorigin>
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css" integrity="sha384-HSMxcRTRxnN+Bdg0JdbxYKrThecOKuH5zCYotlSAcp1+c8xmyTe9GYg1l9a69psu" crossorigin="anonymous">
+<link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap-theme.min.css" integrity="sha384-6pzBo3FDv/PJ8r2KRkGHifhEocL+1X2rVCTTkUfGk7/0pbek5mMa1upzvWbrUbOZ" crossorigin="anonymous">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" integrity="sha512-SfTiTlX6kk+qitfevl/7LibUOeJWlt9rbyDn92a1DqWOw9vWG2MFoays0sgObmWazO5BQPiFucnnEAjpAB+/Sw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+<link rel="stylesheet" href="/templates/ag/css/front-pro.css?v=1794063120">
+<script src="https://code.jquery.com/jquery-1.12.4.min.js" integrity="sha384-nvAa0+6Qg9clwYCGGPpDQLVpLNn0fRaROjHqs13t4Ggj3Ez50XnGQqc/r8MhnRDZ" crossorigin="anonymous"></script>
+<link href="/javascript/jquery/jquery-ui.min.css?v=1732900483" rel="stylesheet" type="text/css">
+<script src="/javascript/config"></script>
+<script src="/javascript/jquery/jquery-ui.min.js?v=1732900483"></script>
+<script src="/javascript/jquery/jquery.searchEnginePanel.js?v=1732900483"></script>
+<script src="/javascript/main/loadSearchEngine.js?v=1732900483"></script>
+<script src="/javascript/jquery/jquery.custom.js?v=1732900483"></script>
+<script src="https://stackpath.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js" integrity="sha384-aJ21OjlMXNL5UyIl/XNwTMqvzeRMZH2w8c5cRVpzpU8Y5bApTppSuUkhZXN0VxHd" crossorigin="anonymous" defer></script>
+<script src="/javascript/front/front.js?v=1797366390" defer></script>
+<script src="/javascript/front/pwa.js?v=1797952774" defer></script>
+<link href="/templates/ag/css/pharmacy-pro.css?v=1798044832" rel="stylesheet" type="text/css" />
+<meta name="robots" content="index, follow" />
+<link rel="canonical" href="https://www.annuaire-gratuit.ma/pharmacie-garde-mohammedia.html" /><script defer src="/javascript/pharmacy/pharmacyList.js?v=1793394922"></script>
+<script type="text/javascript">
+$(document).on('click', '.ag_rating_star_btn', function(event) {
+	event.preventDefault();
+	event.stopPropagation();
+
+	var $btn = $(this);
+	var $widget = $btn.closest('.ag_rating_widget');
+	if ($widget.hasClass('ag_rating_done') || $widget.data('loading')) {
+		return false;
+	}
+
+	$widget.data('loading', true);
+	$.post('/ajax/resultLike.php', {
+		type: $widget.data('type'),
+		key: $widget.data('key'),
+		value: $btn.data('value')
+	}, function(response) {
+		if (response && response.status == 'ok') {
+			$widget.addClass('ag_rating_done').attr('data-selected', response.value);
+			$widget.find('.ag_rating_star_btn').removeClass('is-active').attr('aria-checked', 'false');
+			$widget.find('.ag_rating_star_btn').each(function() {
+				var $star = $(this);
+				if (parseInt($star.data('value'), 10) <= parseInt(response.value, 10)) {
+					$star.addClass('is-active').attr('aria-checked', 'true');
+				}
+			});
+			$widget.find('.ag_rating_display').css('--rating', response.average);
+			$widget.find('.ag_rating_average_value').text(response.average);
+			$widget.find('.ag_rating_count_value').text(response.ratingCount);
+			$widget.find('.ag_rating_status').text('Merci pour votre note');
+		}
+	}, 'json').always(function() {
+		$widget.data('loading', false);
+	});
+
+	return false;
+});
+</script>
+<meta property="og:title" content="Pharmacies de garde Mohammedia">
+<meta property="og:type" content="website">
+<meta property="og:description" content="Pharmacie de garde la plus proche de chez vous &agrave; Mohammedia">
+<meta property="og:url" content="https://www.annuaire-gratuit.ma/pharmacie-garde-mohammedia.html">
+<meta property="og:site_name" content="Pharmacies de garde Mohammedia">
+<meta property="og:image" content="https://www.annuaire-gratuit.ma/media/pharmacies/pharmacie-garde-maroc13.png" >
+<style>
+#phsbar {margin-top: 42px;}
+li.ag_listing_item a {color: #333;}
+.phlistpg li.ag_listing_item a {color: #23527c;}
+h3 { margin-top: 10px !important;}
+.garde_status {color: #828282}
+.garde_filter a {font-size: 13px;}
+.q_nbph {font-size: 11px; color: #449944;}
+.map_property {margin-top: 10px;}
+#search_city_button {margin-bottom: 7px;}
+.menuright div.h3 {margin-top: 0px;}
+.ag_rating_display {--rating: 0; position: relative; display: inline-block; color: #d8d8d8; font-size: 1.7rem; line-height: 1; letter-spacing: 2px;}
+.ag_rating_display:before {content: '★★★★★';}
+.ag_rating_display:after {content: '★★★★★'; position: absolute; top: 0; left: 0; width: calc((var(--rating) / 5) * 100%); overflow: hidden; color: #f4b400; white-space: nowrap;}
+.ag_rating_display_sm {font-size: 1.3rem;}
+.ag_page_like_box.ag_rating_box {margin-top: 12px;}
+.ag_rating_widget {display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: center; padding: 14px 16px; border: 1px solid #e8e8e8; border-radius: 10px; background: #fffdf5;}
+.ag_rating_widget_head {display: flex; flex-direction: column; gap: 2px;}
+.ag_rating_widget_head strong {font-size: 1.5rem; color: #2d2d2d;}
+.ag_rating_widget_head span {font-size: 1.2rem; color: #777;}
+.ag_rating_actions {display: inline-flex; gap: 4px; flex-direction: row-reverse;}
+.ag_rating_star_btn {border: 0; background: transparent; color: #d8d8d8; font-size: 2.8rem; line-height: 1; padding: 0; cursor: pointer;}
+.ag_rating_star_btn.is-active,
+.ag_rating_widget:not(.ag_rating_done) .ag_rating_star_btn:hover,
+.ag_rating_widget:not(.ag_rating_done) .ag_rating_star_btn:hover ~ .ag_rating_star_btn {color: #f4b400;}
+.ag_rating_widget.ag_rating_done .ag_rating_star_btn {cursor: default;}
+.ag_rating_summary {display: inline-flex; align-items: center; gap: 8px; flex-wrap: wrap; color: #555;}
+.ag_rating_status {font-size: 1.2rem; color: #398339;}
+.ag_city_rating, .ag_quartier_rating {display: inline-flex; align-items: center; gap: 6px; flex-wrap: wrap; color: #666;}
+.ag_city_rating {margin-top: 8px; font-size: 1.2rem;}
+.ag_quartier_rating {font-size: 1.1rem;}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Annuaire","item":"https://www.annuaire-gratuit.ma/"},{"@type":"ListItem","position":2,"name":"Pharmacies de garde","item":"https://www.annuaire-gratuit.ma/pharmacie-garde-maroc.html"},{"@type":"ListItem","position":3,"name":"Pharmacie de garde Mohammedia","item":"https://www.annuaire-gratuit.ma/pharmacie-garde-mohammedia.html"}]}</script>
+<script type="text/plain" data-delay async data-delay-src="https://www.googletagmanager.com/gtag/js?id=GT-P826JXHG"></script>
+<script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'GT-P826JXHG');
+</script>
+<script type="text/plain" data-delay async data-delay-src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7758675651757132" crossorigin="anonymous"></script>
+<script src="https://accounts.google.com/gsi/client" async defer></script>
+<script type="text/javascript">
+function agGlobalGoogleOneTapCallback(response) {
+    if (!response || !response.credential) {
+        return;
+    }
+
+    var canonical = document.querySelector("link[rel=canonical]");
+    var ctxNode = document.getElementById("ag-ret-context");
+    var ctx = ctxNode ? ctxNode.dataset : {};
+
+    jQuery.ajax({
+        url: "/webmaster/googleConnect",
+        type: "POST",
+        dataType: "json",
+        data: {
+            credential: response.credential,
+            signupPageUrl: window.location.href || "",
+            signupPageTitle: document.title || "",
+            canonicalUrl: canonical ? canonical.href : "",
+            ctxCategoryId: ctx.categoryId || "",
+            ctxRegionId: ctx.regionId || "",
+            ctxCity: ctx.city || ""
+        },
+        success: function(resp) {
+            if (resp.status == "ok" && resp.redirectUrl) {
+                window.location.href = resp.redirectUrl;
+            }
+        }
+    });
+}
+
+window.addEventListener("load", function() {
+    if (!window.google || !google.accounts || !google.accounts.id) {
+        return;
+    }
+
+    var promptParentId = "ag_google_onetap_holder";
+    var promptParent = document.getElementById(promptParentId);
+    if (!promptParent) {
+        promptParent = document.createElement("div");
+        promptParent.id = promptParentId;
+        promptParent.className = "ag_google_onetap_holder";
+        document.body.appendChild(promptParent);
+    }
+
+    google.accounts.id.initialize({
+        client_id: "476897914441-qe6m2l8s9ialogdrbfp3mn745b90mv5a.apps.googleusercontent.com",
+        callback: agGlobalGoogleOneTapCallback,
+        cancel_on_tap_outside: true,
+        prompt_parent_id: promptParentId
+    });
+    google.accounts.id.prompt();
+});
+</script>
+</head>
+<body class="ag-front ag-page-pharmacy">
+<a class="ag-skip" href="#ag-content">Aller au contenu</a>
+<header class="ag-h" id="header_part">
+<div class="ag-h-bar">
+<div class="ag-h-in">
+<button type="button" class="ag-h-burger" data-ag-drawer-open aria-controls="agDrawer" aria-expanded="false"><span class="ag-h-burger-lines" aria-hidden="true"><i></i><i></i><i></i></span><span class="ag-sr">Ouvrir le menu</span></button>
+<a class="ag-h-logo" href="https://www.annuaire-gratuit.ma/" aria-label="Annuaire Gratuit, accueil">
+<span class="ag-logo"><svg class="ag-logo-mark" viewBox="0 0 40 48" width="34" height="41" aria-hidden="true" focusable="false"><defs><linearGradient id="agLogoGrad" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a2a"/><stop offset="1" stop-color="#e05300"/></linearGradient></defs><path fill="url(#agLogoGrad)" d="M20 1.5C9.8 1.5 1.5 9.6 1.5 19.6c0 13.2 15.6 26.3 16.3 26.9a3.4 3.4 0 0 0 4.4 0c.7-.6 16.3-13.7 16.3-26.9C38.5 9.6 30.2 1.5 20 1.5z"/><g fill="#fff"><rect x="13" y="12.6" width="14" height="14" rx="1.6"/><rect x="13" y="12.6" width="14" height="14" rx="1.6" transform="rotate(45 20 19.6)"/></g><circle cx="20" cy="19.6" r="3.6" fill="#e05300"/></svg><span class="ag-logo-text"><span class="ag-logo-name">Annuaire<b>Gratuit</b></span><span class="ag-logo-tag">Maroc · Annuaire pro</span></span></span>
+</a>
+<form class="ag-h-search" id="searchform" action="/site/search/" method="get" role="search" aria-label="Rechercher un professionnel">
+<label class="ag-h-field ag-h-field-what" for="search_keyword_buton"><span class="ag-h-field-label">Quoi</span><input id="search_keyword_buton" data-ag-ac="keyword" type="search" name="phrase" autocomplete="off" maxlength="80" enterkeyhint="search" placeholder="Activité, nom, spécialité…" value=""></label>
+<label class="ag-h-field ag-h-field-where" for="search_where_buton"><span class="ag-h-field-label">Où</span><input id="search_where_buton" data-ag-ac="city" type="search" name="where" autocomplete="off" maxlength="60" placeholder="Ville, quartier…" value=""></label>
+<input type="hidden" name="isNewSearch" value="true">
+<button class="ag-h-search-btn" type="submit" name="go" value="Trouver"><i class="fa fa-search" aria-hidden="true"></i><span>Rechercher</span></button>
+</form>
+<div class="ag-h-actions">
+<button type="button" class="ag-h-icon ag-h-search-toggle" data-ag-search-toggle aria-expanded="false" aria-controls="searchform"><i class="fa fa-search" aria-hidden="true"></i><span class="ag-sr">Rechercher</span></button>
+<a class="ag-h-link ag-guest-only" href="/mon-compte/connexion.html"><i class="fa fa-user-circle-o" aria-hidden="true"></i><span>Se connecter</span></a>
+<div class="ag-h-menu ag-member-only" data-ag-menu>
+<button type="button" class="ag-h-link ag-h-account" aria-haspopup="true" aria-expanded="false"><span class="ag-h-avatar" aria-hidden="true"><i class="fa fa-user"></i></span><span>Mon espace</span><i class="fa fa-angle-down ag-h-caret" aria-hidden="true"></i></button>
+<div class="ag-h-pop" role="menu">
+<p class="ag-h-pop-title">Espace Pro</p>
+<a role="menuitem" href="/mon-compte/mon-espace.html"><i class="fa fa-th-large" aria-hidden="true"></i> Tableau de bord</a>
+<a role="menuitem" href="/mon-compte/gestion.html"><i class="fa fa-list-alt" aria-hidden="true"></i> Mes annonces</a>
+<a role="menuitem" href="/mon-compte/statistiques.html"><i class="fa fa-line-chart" aria-hidden="true"></i> Statistiques</a>
+<a role="menuitem" href="/mon-compte/messagerie.html"><i class="fa fa-envelope-o" aria-hidden="true"></i> Messagerie</a>
+<a role="menuitem" href="/mon-compte/mes-favoris.html"><i class="fa fa-heart-o" aria-hidden="true"></i> Mes favoris</a>
+<span class="ag-h-pop-sep" role="separator"></span>
+<a role="menuitem" href="/mon-compte/deconnexion.html"><i class="fa fa-sign-out" aria-hidden="true"></i> Déconnexion</a>
+</div>
+</div>
+<a class="ag-h-cta" href="/mon-compte/deposer-annonce.html"><i class="fa fa-plus" aria-hidden="true"></i><span>Déposer une annonce</span></a>
+</div>
+</div>
+</div>
+<div class="ag-h-backdrop" data-ag-drawer-close hidden></div>
+<nav class="ag-h-nav" id="agDrawer" aria-label="Navigation principale">
+<div class="ag-h-in">
+<div class="ag-h-drawer-head">
+<span class="ag-logo ag-logo-sm"><svg class="ag-logo-mark" viewBox="0 0 40 48" width="34" height="41" aria-hidden="true" focusable="false"><defs><linearGradient id="agLogoGradsm" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a2a"/><stop offset="1" stop-color="#e05300"/></linearGradient></defs><path fill="url(#agLogoGradsm)" d="M20 1.5C9.8 1.5 1.5 9.6 1.5 19.6c0 13.2 15.6 26.3 16.3 26.9a3.4 3.4 0 0 0 4.4 0c.7-.6 16.3-13.7 16.3-26.9C38.5 9.6 30.2 1.5 20 1.5z"/><g fill="#fff"><rect x="13" y="12.6" width="14" height="14" rx="1.6"/><rect x="13" y="12.6" width="14" height="14" rx="1.6" transform="rotate(45 20 19.6)"/></g><circle cx="20" cy="19.6" r="3.6" fill="#e05300"/></svg><span class="ag-logo-text"><span class="ag-logo-name">Annuaire<b>Gratuit</b></span><span class="ag-logo-tag">Maroc · Annuaire pro</span></span></span>
+<button type="button" class="ag-h-icon" data-ag-drawer-close><i class="fa fa-times" aria-hidden="true"></i><span class="ag-sr">Fermer le menu</span></button>
+</div>
+<ul class="ag-h-links">
+<li class="ag-h-dd" data-ag-menu>
+<a href="/categories"><i class="fa fa-th-large" aria-hidden="true"></i> Annuaire</a>
+<button type="button" class="ag-h-dd-btn" aria-haspopup="true" aria-expanded="false"><i class="fa fa-angle-down" aria-hidden="true"></i><span class="ag-sr">Sous-menu Annuaire</span></button>
+<div class="ag-h-pop ag-h-mega" role="menu">
+<a role="menuitem" href="/categories"><span class="ag-h-mega-ico"><i class="fa fa-th-large" aria-hidden="true"></i></span><span><strong>Catégories</strong><small>Toutes les activités professionnelles</small></span></a>
+<a role="menuitem" href="/annuaire-par-ville"><span class="ag-h-mega-ico"><i class="fa fa-map-marker" aria-hidden="true"></i></span><span><strong>Annuaire par ville</strong><small>Les professionnels de votre ville</small></span></a>
+<a role="menuitem" href="/annuaire-inverse"><span class="ag-h-mega-ico"><i class="fa fa-phone" aria-hidden="true"></i></span><span><strong>Annuaire inversé</strong><small>Qui se cache derrière un numéro ?</small></span></a>
+<a role="menuitem" href="/mots-A.html"><span class="ag-h-mega-ico"><i class="fa fa-sort-alpha-asc" aria-hidden="true"></i></span><span><strong>Annuaire alphabétique</strong><small>Parcourir les activités de A à Z</small></span></a>
+</div>
+</li>
+<li><a href="/pharmacie-garde-maroc.html" aria-current="true"><i class="fa fa-plus-square" aria-hidden="true"></i> Pharmacies de garde</a></li>
+<li class="ag-h-dd" data-ag-menu>
+<a href="/horaires-train-maroc.html"><i class="fa fa-clock-o" aria-hidden="true"></i> Horaires</a>
+<button type="button" class="ag-h-dd-btn" aria-haspopup="true" aria-expanded="false"><i class="fa fa-angle-down" aria-hidden="true"></i><span class="ag-sr">Sous-menu Horaires</span></button>
+<div class="ag-h-pop ag-h-mega" role="menu">
+<a role="menuitem" href="/horaires-train-maroc.html"><span class="ag-h-mega-ico"><i class="fa fa-train" aria-hidden="true"></i></span><span><strong>Horaires de train</strong><small>Trajets et horaires ONCF</small></span></a>
+<a role="menuitem" href="/horaires-autocar-ctm.html"><span class="ag-h-mega-ico"><i class="fa fa-bus" aria-hidden="true"></i></span><span><strong>Horaires autocar CTM</strong><small>Départs, prix et réservation</small></span></a>
+<a role="menuitem" href="/horaires-prieres-maroc.html"><span class="ag-h-mega-ico"><i class="fa fa-moon-o" aria-hidden="true"></i></span><span><strong>Horaires de prière</strong><small>Par ville, mis à jour chaque jour</small></span></a>
+<a role="menuitem" href="/jours-feries-maroc"><span class="ag-h-mega-ico"><i class="fa fa-calendar" aria-hidden="true"></i></span><span><strong>Jours fériés et fêtes</strong><small>Calendrier national et religieux</small></span></a>
+</div>
+</li>
+<li class="ag-h-dd" data-ag-menu>
+<a href="/calcul-salaire-net-maroc"><i class="fa fa-calculator" aria-hidden="true"></i> Services</a>
+<button type="button" class="ag-h-dd-btn" aria-haspopup="true" aria-expanded="false"><i class="fa fa-angle-down" aria-hidden="true"></i><span class="ag-sr">Sous-menu Services</span></button>
+<div class="ag-h-pop ag-h-mega" role="menu">
+<a role="menuitem" href="/calcul-salaire-net-maroc"><span class="ag-h-mega-ico"><i class="fa fa-money" aria-hidden="true"></i></span><span><strong>Calcul du salaire net</strong><small>Brut en net : CNSS, AMO, IR</small></span></a>
+<a role="menuitem" href="/simulateur-credit-maroc"><span class="ag-h-mega-ico"><i class="fa fa-calculator" aria-hidden="true"></i></span><span><strong>Simulateur de crédit</strong><small>Immobilier, auto, consommation</small></span></a>
+<a role="menuitem" href="/frais-notaire-maroc"><span class="ag-h-mega-ico"><i class="fa fa-home" aria-hidden="true"></i></span><span><strong>Frais de notaire</strong><small>Droits, conservation, honoraires</small></span></a>
+<a role="menuitem" href="/urgences-maroc"><span class="ag-h-mega-ico"><i class="fa fa-ambulance" aria-hidden="true"></i></span><span><strong>Urgences et numéros utiles</strong><small>SAMU, hôpitaux, cliniques par ville</small></span></a>
+<a role="menuitem" href="/taux-de-change-maroc"><span class="ag-h-mega-ico"><i class="fa fa-exchange" aria-hidden="true"></i></span><span><strong>Taux de change</strong><small>Euro, dollar, riyal en dirham</small></span></a>
+<a role="menuitem" href="/medicaments.html"><span class="ag-h-mega-ico"><i class="fa fa-medkit" aria-hidden="true"></i></span><span><strong>Médicaments</strong><small>Prix des médicaments au Maroc</small></span></a>
+</div>
+</li>
+<li class="ag-h-dd" data-ag-menu>
+<a href="/devis-artisans-maroc"><i class="fa fa-file-text-o" aria-hidden="true"></i> Devis</a>
+<button type="button" class="ag-h-dd-btn" aria-haspopup="true" aria-expanded="false"><i class="fa fa-angle-down" aria-hidden="true"></i><span class="ag-sr">Sous-menu Devis</span></button>
+<div class="ag-h-pop ag-h-mega" role="menu">
+<a role="menuitem" href="/devis-artisans-maroc"><span class="ag-h-mega-ico"><i class="fa fa-wrench" aria-hidden="true"></i></span><span><strong>Devis artisans et dépannage</strong><small>Décrivez votre panne, recevez 3 devis</small></span></a>
+<a role="menuitem" href="/devis-assurance-auto-maroc"><span class="ag-h-mega-ico"><i class="fa fa-car" aria-hidden="true"></i></span><span><strong>Devis assurance auto</strong><small>Comparez les offres des courtiers</small></span></a>
+</div>
+</li>
+<li><a href="/blog"><i class="fa fa-book" aria-hidden="true"></i> Guides</a></li>
+</ul>
+<a class="ag-h-pro" href="/mon-compte/deposer-annonce.html"><span class="ag-h-pro-badge">Pro</span> Inscrivez votre activité gratuitement <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+<div class="ag-h-drawer-foot">
+<a class="ag-h-cta" href="/mon-compte/deposer-annonce.html"><i class="fa fa-plus" aria-hidden="true"></i> Déposer une annonce</a>
+<a class="ag-h-drawer-link ag-guest-only" href="/mon-compte/connexion.html"><i class="fa fa-user-circle-o" aria-hidden="true"></i> Se connecter / Créer un compte</a>
+<a class="ag-h-drawer-link ag-member-only" href="/mon-compte/mon-espace.html"><i class="fa fa-th-large" aria-hidden="true"></i> Mon Espace Pro</a>
+</div>
+</div>
+</nav>
+</header>
+<div id="principal" class="main-with main-with-1000">
+<div class="container-fluid" id="ag-content">
+<div class="container-fluid">
+<div class="row">
+<div class="col-md-8">
+<div class="row column ag-ph-page">
+<nav class="show_arbo ag-ph-crumb" aria-label="Fil d'Ariane">
+<a href="https://www.annuaire-gratuit.ma/" class="link_showarbo">Annuaire</a> &gt;
+<a href="/pharmacie-garde-maroc.html" class="link_showarbo">Pharmacie de garde</a>
+&gt; <a href="/pharmacie-garde-mohammedia.html" class="link_showarbo">Mohammedia</a>
+</nav>
+<header class="ag-ph-hero">
+<span class="ag-ph-hero-icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="26" height="26"><path fill="currentColor" d="M9 2h6v7h7v6h-7v7H9v-7H2V9h7z"/></svg></span>
+<div class="ag-ph-hero-text">
+<h1>Pharmacie de garde à Mohammedia</h1>
+<p class="ag-ph-hero-sub">Liste des pharmacies de garde ouvertes aujourd'hui &agrave; Mohammedia (Samedi 26 Décembre 2026)</p>
+<p class="ag-ph-hero-ar" lang="ar" dir="rtl">صيدليات الحراسة بالمحمدية (الحراسة الليلية و النهارية)</p>
+</div>
+</header>
+<div class="ag-ph-bar" id="agPharmacyTools" data-city="Mohammedia">
+<nav class="ag-ph-seg" aria-label="Type de garde">
+<a href="/pharmacie-garde-mohammedia.html" class="is-active" aria-current="page">Toutes</a>
+<a href="/pharmacie-garde-mohammedia/garde-jour.html" title="Pharmacies de garde de jour"><i class="fa fa-sun-o" aria-hidden="true"></i> Jour</a>
+<a href="/pharmacie-garde-mohammedia/garde-nuit.html" title="Pharmacies de garde de nuit"><i class="fa fa-moon-o" aria-hidden="true"></i> Nuit</a>
+<a href="/pharmacie-garde-mohammedia/garde-24h.html" title="Pharmacies de garde 24h/24"><i class="fa fa-clock-o" aria-hidden="true"></i> 24h/24</a>
+</nav>
+<p class="ag_ph_tool_status" id="agPharmacyToolStatus" role="status" hidden></p>
+</div>
+<h2 class="ag_ph_list_title">Pharmacies de garde : Mohammedia</h2>
+<p class="ag_ph_empty">La liste de garde de Mohammedia n'est pas encore disponible pour aujourd'hui. Revenez un peu plus tard ou <a href="/pharmacie-garde-maroc.html">consultez les autres villes</a>.</p>
+<div id="ag-ret-slot"></div>
+<section class="ag-ph-tip">
+<i class="fa fa-info-circle" aria-hidden="true"></i>
+<div>
+<strong>Conseil avant de vous d&eacute;placer</strong>
+<p>Appelez la pharmacie pour confirmer la permanence et la disponibilit&eacute; de votre m&eacute;dicament. Une information erron&eacute;e ? <a href="mailto:sos-pharma@annuaire-gratuit.ma?subject=Correction pharmacie de garde Mohammedia">Signaler une correction</a></p>
+</div>
+</section>
+<div class="ag-ph-feedback">
+<div class="ag_rating_widget " data-type="pharmacy" data-key="pharmacy_city_19" data-selected="0">
+<div class="ag_rating_widget_head">
+<strong>Cette liste vous a-t-elle aid&eacute; ?</strong>
+<span class="ag_rating_status">Notez-la en un clic</span>
+</div>
+<div class="ag_rating_actions" role="radiogroup" aria-label="Noter cette page de 1 &agrave; 5 &eacute;toiles">
+<button type="button" class="ag_rating_star_btn " data-value="5" aria-checked="false" title="Noter 5 sur 5"><span aria-hidden="true">&#9733;</span></button>
+<button type="button" class="ag_rating_star_btn " data-value="4" aria-checked="false" title="Noter 4 sur 5"><span aria-hidden="true">&#9733;</span></button>
+<button type="button" class="ag_rating_star_btn " data-value="3" aria-checked="false" title="Noter 3 sur 5"><span aria-hidden="true">&#9733;</span></button>
+<button type="button" class="ag_rating_star_btn " data-value="2" aria-checked="false" title="Noter 2 sur 5"><span aria-hidden="true">&#9733;</span></button>
+<button type="button" class="ag_rating_star_btn " data-value="1" aria-checked="false" title="Noter 1 sur 5"><span aria-hidden="true">&#9733;</span></button>
+</div>
+<div class="ag_rating_summary">
+<span class="ag_rating_display ag_rating_display_sm" style="--rating: 5;"></span>
+<span class="meta_rating"><i class="ag_rating_average_value">5</i>/5 - <i class="ag_rating_count_value">4</i> avis</span>
+</div>
+</div>
+<div class="ag-ph-share">
+<span>Partager la liste de Mohammedia</span>
+<a class="is-wa" href="https://wa.me/?text=Pharmacies%20de%20garde%20%C3%A0%20Mohammedia%20aujourd%27hui%20%3A%20https%3A%2F%2Fwww.annuaire-gratuit.ma%2Fpharmacie-garde-mohammedia.html" target="_blank" rel="noopener" title="Partager sur WhatsApp"><i class="fa fa-whatsapp" aria-hidden="true"></i><b>WhatsApp</b></a>
+<a class="is-fb" href="https://www.facebook.com/sharer.php?u=https%3A%2F%2Fwww.annuaire-gratuit.ma%2Fpharmacie-garde-mohammedia.html" target="_blank" rel="noopener" title="Partager sur Facebook"><i class="fa fa-facebook" aria-hidden="true"></i><b>Facebook</b></a>
+<button type="button" class="is-copy" data-ag-copy="https://www.annuaire-gratuit.ma/pharmacie-garde-mohammedia.html" title="Copier le lien"><i class="fa fa-link" aria-hidden="true"></i><b>Copier le lien</b></button>
+</div>
+</div>
+<div class="col-xs-12">
+<script type="text/plain" data-delay async data-delay-src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7758675651757132"
+			 crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-7758675651757132"
+data-ad-slot="9362528588"
+data-ad-format="auto"
+data-full-width-responsive="true"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+<div class="col-xs-12 pharma_description ag-ph-seo">
+<div class="ag_pharma_faq">
+<div class="ag_pharma_faq_head">
+<h2>Questions fr&eacute;quentes sur les pharmacies de garde &agrave; Mohammedia</h2>
+<p>Les r&eacute;ponses ci-dessous vous aident &agrave; trouver plus vite une pharmacie ouverte et &agrave; &eacute;viter les d&eacute;placements inutiles.</p>
+</div>
+<div class="ag_pharma_faq_list">
+<details class="ag_pharma_faq_item" open>
+<summary><h3>Comment trouver rapidement une pharmacie de garde &agrave; Mohammedia ?</h3></summary>
+<p>Consultez la liste du jour, activez si besoin le filtre de garde de jour, garde de nuit ou 24h, puis choisissez la pharmacie la plus proche de votre position ou de votre quartier.</p>
+</details>
+<details class="ag_pharma_faq_item">
+<summary><h3>Quelle diff&eacute;rence entre garde de jour, garde de nuit et garde 24h ?</h3></summary>
+<p>La garde de jour couvre les horaires journ&eacute;e, la garde de nuit concerne les urgences en soir&eacute;e et pendant la nuit, et la garde 24h indique une disponibilit&eacute; continue sur toute la journ&eacute;e.</p>
+</details>
+<details class="ag_pharma_faq_item">
+<summary><h3>Faut-il appeler la pharmacie avant de se d&eacute;placer ?</h3></summary>
+<p>Oui, c'est recommand&eacute;. Un appel permet de confirmer l'ouverture, l'itin&eacute;raire exact et la disponibilit&eacute; d'un m&eacute;dicament avant de partir.</p>
+</details>
+<details class="ag_pharma_faq_item">
+<summary><h3>Puis-je chercher une pharmacie de garde par quartier &agrave; Mohammedia ?</h3></summary>
+<p>Oui. Si votre ville propose des quartiers, vous pouvez affiner la recherche pour afficher uniquement les pharmacies de garde disponibles dans la zone la plus proche de chez vous.</p>
+</details>
+<details class="ag_pharma_faq_item">
+<summary><h3>Quelles informations sont affich&eacute;es pour chaque pharmacie ?</h3></summary>
+<p>La page peut afficher le nom de la pharmacie, le type de garde, l'adresse, le quartier, le num&eacute;ro de t&eacute;l&eacute;phone, la localisation et parfois la distance si elle est disponible.</p>
+</details>
+<details class="ag_pharma_faq_item">
+<summary><h3>Comment savoir si une pharmacie est la plus proche de moi ?</h3></summary>
+<p>Utilisez le bouton &laquo; Pr&egrave;s de moi &raquo; ou comparez les quartiers et les adresses. Cela permet d'identifier plus facilement l'option la plus pratique.</p>
+</details>
+<details class="ag_pharma_faq_item">
+<summary><h3>Les pharmacies affich&eacute;es sont-elles mises &agrave; jour ?</h3></summary>
+<p>La liste est publi&eacute;e chaque jour pour consulter les permanences en cours. Pour une urgence ou un doute, il reste pr&eacute;f&eacute;rable de contacter la pharmacie avant de vous d&eacute;placer.</p>
+</details>
+</div>
+</div>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Comment trouver rapidement une pharmacie de garde à Mohammedia ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Consultez la liste du jour, utilisez les filtres de garde de jour, de nuit ou 24h, puis choisissez la pharmacie la plus proche de votre quartier ou de votre position."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelle différence entre garde de jour, garde de nuit et garde 24h ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La garde de jour couvre les horaires de journée, la garde de nuit concerne les urgences du soir et de la nuit, et la garde 24h indique une disponibilité continue."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Faut-il appeler la pharmacie avant de se déplacer ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Appeler permet de confirmer l'ouverture, l'itinéraire et la disponibilité éventuelle du médicament recherché."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Peut-on chercher une pharmacie de garde par quartier à Mohammedia ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Oui. Quand les quartiers sont disponibles, vous pouvez affiner la recherche pour afficher uniquement les pharmacies de garde de la zone la plus proche."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Quelles informations sont affichées pour chaque pharmacie ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La page peut afficher le nom de la pharmacie, le type de garde, l'adresse, le quartier, le numéro de téléphone, la localisation et parfois la distance."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Les pharmacies affichées sont-elles mises à jour ?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "La liste aide à consulter les permanences du jour. En cas d'urgence ou de doute, il reste recommandé de téléphoner avant de se déplacer."
+      }
+    }
+  ]
+}
+</script>
+<section class="ag-ph-ar" lang="ar" dir="rtl">
+<h3 class="title_h3_arabic">صيدليات الحراسة بالمحمدية</h3>
+<p>خدمة صيدليات الحراسة بالمحمدية مجانية وتسمح لك بالبحث عن صيدلية مفتوحة أيام الأحد والعطلات الرسمية و تحديد أفضل طريق للوصول إليها بسهولة.</p>
+<p>تمنحك قائمة صيدليات الحراسة بالمحمدية إمكانية البحث عن الصيدليات المفتوحة ليلاً و نهارا وطوال اليوم (24 ساعة).</p>
+</section>
+</div>
+<nav class="col-xs-12 ag-ph-more" aria-label="Liens utiles">
+<a href="/pharmacie-garde-maroc.html"><i class="fa fa-exchange" aria-hidden="true"></i> Changer de ville</a>
+<a href="https://www.annuaire-gratuit.ma/pharmacies/_mohammedia"><i class="fa fa-list" aria-hidden="true"></i> Toutes les pharmacies &agrave; Mohammedia</a>
+<a href="https://www.annuaire-gratuit.ma/medicaments.html"><i class="fa fa-medkit" aria-hidden="true"></i> Annuaire des m&eacute;dicaments</a>
+<a href="mailto:sos-pharma@annuaire-gratuit.ma?subject=Ajout d'une pharmacie de garde&body=Ville:Mohammedia, Pharmacie: , P&eacute;riode:"><i class="fa fa-plus" aria-hidden="true"></i> Ajouter votre pharmacie de garde</a>
+</nav>
+</div>
+</div>
+<aside class="col-md-4 ag-ph-side" id="phsbar">
+<div class="row menuright ag-ph-side-ad">
+<script type="text/plain" data-delay async data-delay-src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7758675651757132"
+			crossorigin="anonymous"></script>
+<ins class="adsbygoogle"
+style="display:block"
+data-ad-client="ca-pub-7758675651757132"
+data-ad-slot="4763362852"
+data-ad-format="auto"
+data-full-width-responsive="true"></ins>
+<script>
+(adsbygoogle = window.adsbygoogle || []).push({});
+</script>
+</div>
+<a class="ag-ph-card ag-ph-emergency" href="/urgences-maroc/mohammedia"><i class="fa fa-ambulance" aria-hidden="true"></i> <span><strong>Urgences &agrave; Mohammedia</strong><small>SAMU 141, protection civile 15, h&ocirc;pitaux, cliniques et ambulances</small></span></a>
+<div class="ag-ph-card ph_blocmed">
+<h2 class="h4">Prix des m&eacute;dicaments</h2>
+<p>Consultez le prix, la composition et la notice d'un m&eacute;dicament avant d'aller &agrave; la pharmacie.</p>
+<input id="search_med_button" class="form-control" autocomplete="off" type="search" name="medicament" aria-label="Nom du médicament ou composition" maxlength="80" placeholder="Nom ou composition, ex : Supradyn" />
+<a class="ag-ph-card-link" href="https://www.annuaire-gratuit.ma/medicaments.html">Liste compl&egrave;te des m&eacute;dicaments <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+<script type='text/javascript'>
+		$(document).ready(function() {
+		$('#search_med_button').autocomplete({
+			source : 'https://www.annuaire-gratuit.ma/ajax/medSearch.php',
+			minLength : 2,
+			select: function (event, ui) {
+					if (typeof ui.item.link !== 'undefined')
+					{
+						window.location = ui.item.link;
+					}
+				}
+		});
+		});
+		</script>
+</div>
+<nav class="ag-ph-card ag-ph-cities" aria-label="Pharmacies de garde dans les autres villes">
+<h2 class="h4">Pharmacies de garde <small>autres villes</small></h2>
+<ul>
+<li><a href="/pharmacie-garde-tanger.html" title="Pharmacies de garde Tanger">Tanger</a></li>
+<li><a href="/pharmacie-garde-rabat.html" title="Pharmacies de garde Rabat">Rabat</a></li>
+<li><a href="/pharmacie-garde-sale.html" title="Pharmacies de garde Sale">Sale</a></li>
+<li><a href="/pharmacie-garde-meknes.html" title="Pharmacies de garde Meknes">Meknes</a></li>
+<li><a href="/pharmacie-garde-casablanca.html" title="Pharmacies de garde Casablanca">Casablanca</a></li>
+<li><a href="/pharmacie-garde-fes.html" title="Pharmacies de garde Fes">Fes</a></li>
+<li><a href="/pharmacie-garde-sefrou.html" title="Pharmacies de garde Sefrou">Sefrou</a></li>
+<li><a href="/pharmacie-garde-marrakech.html" title="Pharmacies de garde Marrakech">Marrakech</a></li>
+<li><a href="/pharmacie-garde-nador.html" title="Pharmacies de garde Nador">Nador</a></li>
+<li><a href="/pharmacie-garde-temara.html" title="Pharmacies de garde Temara">Temara</a></li>
+<li><a href="/pharmacie-garde-kenitra.html" title="Pharmacies de garde Kenitra">Kenitra</a></li>
+<li><a href="/pharmacie-garde-selouane.html" title="Pharmacies de garde Selouane">Selouane</a></li>
+<li><a href="/pharmacie-garde-tetouan.html" title="Pharmacies de garde Tetouan">Tetouan</a></li>
+<li><a href="/pharmacie-garde-el-jadida.html" title="Pharmacies de garde El Jadida">El Jadida</a></li>
+<li><a href="/pharmacie-garde-agadir.html" title="Pharmacies de garde Agadir">Agadir</a></li>
+<li><a href="/pharmacie-garde-safi.html" title="Pharmacies de garde Safi">Safi</a></li>
+<li><a href="/pharmacie-garde-ben-guerir.html" title="Pharmacies de garde Ben Guerir">Ben Guerir</a></li>
+<li><a href="/pharmacie-garde-khouribga.html" title="Pharmacies de garde Khouribga">Khouribga</a></li>
+<li><a href="/pharmacie-garde-oujda.html" title="Pharmacies de garde Oujda">Oujda</a></li>
+<li><a href="/pharmacie-garde-berrechid.html" title="Pharmacies de garde Berrechid">Berrechid</a></li>
+</ul>
+<a class="ag-ph-card-link" href="/pharmacie-garde-maroc.html" title="Pharmacies de garde Maroc">Toutes les villes <i class="fa fa-angle-right" aria-hidden="true"></i></a>
+</nav>
+</aside>
+<div class="fixe">&nbsp;</div>
+</div>
+</div>
+</div>
+<footer id="bottom" class="col-xs-12 ag_site_footer">
+<div id="column_bottom" class="ag_site_footer_inner">
+<div class="ag_footer_brand">
+<a class="ag_footer_logo" href="https://www.annuaire-gratuit.ma/" aria-label="Annuaire Gratuit, accueil">
+<span class="ag-logo ag-logo-light"><svg class="ag-logo-mark" viewBox="0 0 40 48" width="34" height="41" aria-hidden="true" focusable="false"><defs><linearGradient id="agLogoGradlight" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a2a"/><stop offset="1" stop-color="#e05300"/></linearGradient></defs><path fill="url(#agLogoGradlight)" d="M20 1.5C9.8 1.5 1.5 9.6 1.5 19.6c0 13.2 15.6 26.3 16.3 26.9a3.4 3.4 0 0 0 4.4 0c.7-.6 16.3-13.7 16.3-26.9C38.5 9.6 30.2 1.5 20 1.5z"/><g fill="#fff"><rect x="13" y="12.6" width="14" height="14" rx="1.6"/><rect x="13" y="12.6" width="14" height="14" rx="1.6" transform="rotate(45 20 19.6)"/></g><circle cx="20" cy="19.6" r="3.6" fill="#e05300"/></svg><span class="ag-logo-text"><span class="ag-logo-name">Annuaire<b>Gratuit</b></span><span class="ag-logo-tag">Maroc · Annuaire pro</span></span></span>
+</a>
+<p>L'annuaire professionnel marocain pour trouver rapidement une adresse, un téléphone, un service local ou une information pratique.</p>
+<a class="ag-footer-pro" href="/mon-compte/deposer-annonce.html"><span class="ag-h-pro-badge">Pro</span> Inscrire mon activité gratuitement <i class="fa fa-arrow-right" aria-hidden="true"></i></a>
+</div>
+<div class="ag_footer_columns">
+<div class="ag_footer_col">
+<strong>Rechercher</strong>
+<a href="/categories" class="link_black_grey">Toutes les catégories</a>
+<a href="/annuaire-par-ville" class="link_black_grey">Annuaire par ville</a>
+<a href="/mots-A.html" class="link_black_grey">Annuaire alphabétique</a>
+<a href="/annuaire-inverse" class="link_black_grey">Annuaire inversé</a>
+</div>
+<div class="ag_footer_col">
+<strong>Professionnels</strong>
+<a href="/mon-compte/deposer-annonce.html" class="link_black_grey">Ajouter une annonce</a>
+<a href="/mon-compte/mon-espace.html" class="link_black_grey">Espace Pro</a>
+<a href="/publicite.html" class="link_black_grey">Publicité</a>
+<a href="/blog" class="link_black_grey">Guides et conseils</a>
+</div>
+<div class="ag_footer_col">
+<strong>Annuaire Gratuit</strong>
+<a href="/contact.html" class="link_black_grey">Contact</a><a href="/newsletter" class="link_black_grey">Newsletter</a><a href="/politique-de-confidentialite.html" class="link_black_grey" rel="nofollow">Conditions générales d'utilisation</a>
+<a href="/conditions-generales-de-vente.html" class="link_black_grey" rel="nofollow">Conditions générales de vente</a>
+</div>
+<div class="ag_footer_col ag_footer_prayer_col">
+<strong>Horaires de prière</strong>
+<a href="/horaires-prieres-maroc.html" class="link_black_grey">Horaires de prière au Maroc</a>
+<select class="ag_footer_prayer_select" aria-label="Horaires de prière : choisir une ville" onchange="if (this.value) window.location.href=this.value;">
+<option value="">Choisir une ville</option>
+<option value="/horaires-prieres-casablanca-v80.html">Casablanca</option>
+<option value="/horaires-prieres-rabat-sale-v69.html">Rabat Sale</option>
+<option value="/horaires-prieres-marrakech-v84.html">Marrakech</option>
+<option value="/horaires-prieres-tanger-v48.html">Tanger</option>
+<option value="/horaires-prieres-agadir-v95.html">Agadir</option>
+<option value="/horaires-prieres-laayoune-v103.html">Laayoune</option>
+<option value="/horaires-prieres-ain-chair-v6.html">Ain Chair</option>
+<option value="/horaires-prieres-akka-v85.html">Akka</option>
+<option value="/horaires-prieres-aknoul-v14.html">Aknoul</option>
+<option value="/horaires-prieres-al-hoceima-v15.html">Al Hoceima</option>
+<option value="/horaires-prieres-arbaoua-v51.html">Arbaoua</option>
+<option value="/horaires-prieres-asilah-v54.html">Asilah</option>
+<option value="/horaires-prieres-assa-v94.html">Assa</option>
+<option value="/horaires-prieres-azemmour-v86.html">Azemmour</option>
+<option value="/horaires-prieres-azilal-v65.html">Azilal</option>
+<option value="/horaires-prieres-azrou-v37.html">Azrou</option>
+<option value="/horaires-prieres-ben-guerir-v82.html">Ben Guerir</option>
+<option value="/horaires-prieres-beni-mellal-v62.html">Beni Mellal</option>
+<option value="/horaires-prieres-benslimane-v73.html">Benslimane</option>
+<option value="/horaires-prieres-berkane-v5.html">Berkane</option>
+<option value="/horaires-prieres-berrchid-v78.html">Berrchid</option>
+<option value="/horaires-prieres-bni-tadjite-v12.html">Bni Tadjite</option>
+<option value="/horaires-prieres-bouanane-v10.html">Bouanane</option>
+<option value="/horaires-prieres-bouarfa-v3.html">Bouarfa</option>
+<option value="/horaires-prieres-boujdour-v104.html">Boujdour</option>
+<option value="/horaires-prieres-boulemane-v28.html">Boulemane</option>
+<option value="/horaires-prieres-bourd-v18.html">Bourd</option>
+<option value="/horaires-prieres-bouznika-v74.html">Bouznika</option>
+<option value="/horaires-prieres-chefchaouen-v38.html">Chefchaouen</option>
+<option value="/horaires-prieres-dakhla-v105.html">Dakhla</option>
+<option value="/horaires-prieres-demnate-v72.html">Demnate</option>
+<option value="/horaires-prieres-el-gara-v75.html">El Gara</option>
+<option value="/horaires-prieres-el-hajeb-v41.html">El-Hajeb</option>
+<option value="/horaires-prieres-el-jadida-v88.html">El Jadida</option>
+<option value="/horaires-prieres-el-kelaa-des-sraghna-v77.html">El Kelaa des Sraghna</option>
+<option value="/horaires-prieres-el-manzel-beni-yazgha-v25.html">El Manzel Beni Yazgha</option>
+<option value="/horaires-prieres-erfoud-v19.html">Erfoud</option>
+<option value="/horaires-prieres-errachidia-v23.html">Errachidia</option>
+<option value="/horaires-prieres-essaouira-v97.html">Essaouira</option>
+<option value="/horaires-prieres-fes-v32.html">Fes</option>
+</select>
+</div>
+</div>
+<div class="ag_footer_seo_links">
+<div class="ag_footer_seo_col">
+<strong>Mots cles recherches</strong>
+<a href="/tag-maroc-t3.html">maroc</a>
+<a href="/medecins/medecin-generaliste/">Médecin généraliste</a>
+<a href="/avocats/_casablanca">Avocats Casablanca</a>
+<a href="/medecins/chirurgien-dentiste/">dentiste</a>
+<a href="/medecins/medecin-generaliste/_casablanca">Medecin Generaliste Casablanca</a>
+<a href="/tag-maroc-casablanca-t11837.html">Maroc Casablanca</a>
+<a href="/medecins/chirurgien-dentiste/_casablanca">dentiste casablanca</a>
+<a href="/adresse/hotel-m19320.html">hotel</a>
+<a href="/medecins/medecin-generaliste/_rabat">Medecin Generaliste Rabat</a>
+<a href="/ecoles-privees/_casablanca">Écoles Privées Casablanca</a>
+</div>
+<div class="ag_footer_seo_col">
+<strong>Categories par ville</strong>
+<a href="/medecins/medecin-generaliste/_casablanca">Médecin généraliste à Casablanca</a>
+<a href="/medecins/medecin-generaliste/_rabat">Médecin généraliste à Rabat</a>
+<a href="/pharmacies/_casablanca">Pharmacies à Casablanca</a>
+<a href="/medecins/_marrakech">Médecins à Marrakech</a>
+<a href="/medecins/_tanger">Médecins à Tanger</a>
+<a href="/medecins/chirurgien-dentiste/_casablanca">Dentistes à Casablanca</a>
+<a href="/medecins/chirurgien-dentiste/_agadir">Dentistes à Agadir</a>
+<a href="/medecins/_fes">Médecins à Fes</a>
+<a href="/medecins/medecin-generaliste/_oujda">Médecin généraliste à Oujda</a>
+<a href="/medecins/_nador">Médecins à Nador</a>
+</div>
+<div class="ag_footer_seo_col">
+<strong>Pharmacies par ville</strong>
+<a href="/pharmacie-garde-casablanca.html">Pharmacie de garde Casablanca</a>
+<a href="/pharmacie-garde-rabat.html">Pharmacie de garde Rabat</a>
+<a href="/pharmacie-garde-marrakech.html">Pharmacie de garde Marrakech</a>
+<a href="/pharmacie-garde-tanger.html">Pharmacie de garde Tanger</a>
+<a href="/pharmacie-garde-fes.html">Pharmacie de garde Fes</a>
+<a href="/pharmacie-garde-agadir.html">Pharmacie de garde Agadir</a>
+<a href="/pharmacie-garde-oujda.html">Pharmacie de garde Oujda</a>
+<a href="/pharmacie-garde-kenitra.html">Pharmacie de garde Kenitra</a>
+<a href="/pharmacie-garde-meknes.html">Pharmacie de garde Meknes</a>
+<a href="/pharmacie-garde-nador.html">Pharmacie de garde Nador</a>
+</div>
+<div class="ag_footer_seo_col">
+<strong>Trajets de train</strong>
+<a href="/horaires-train-maroc/train-casa-voyageurs-a-rabat-ville-d32-a117">Casa Voyageurs - Rabat Ville</a>
+<a href="/horaires-train-maroc/train-casa-voyageurs-a-marrakech-d32-a83">Casa Voyageurs - Marrakech</a>
+<a href="/horaires-train-maroc/train-tanger-a-rabat-ville-d150-a117">Tanger - Rabat Ville</a>
+<a href="/horaires-train-maroc/train-fes-a-meknes-d58-a89">Fes - Meknes</a>
+<a href="/horaires-train-maroc/train-rabat-ville-a-tanger-d117-a150">Rabat Ville - Tanger</a>
+<a href="/horaires-train-maroc/train-marrakech-a-rabat-ville-d83-a117">Marrakech - Rabat Ville</a>
+<a href="/horaires-train-maroc/train-casa-voyageurs-a-fes-d32-a58">Casa Voyageurs - Fes</a>
+<a href="/horaires-train-maroc/train-rabat-ville-a-kenitra-d117-a70">Rabat Ville - Kenitra</a>
+<a href="/horaires-train-maroc/train-casa-voyageurs-a-el-jadida-d32-a43">Casa Voyageurs - El Jadida</a>
+<a href="/horaires-train-maroc/train-casa-voyageurs-a-settat-d32-a128">Casa Voyageurs - Settat</a>
+</div>
+<div class="ag_footer_seo_col">
+<strong>Services utiles</strong>
+<a href="/pharmacie-garde-maroc.html">Pharmacies de garde</a>
+<a href="/urgences-maroc">Urgences et numéros utiles</a>
+<a href="/medicaments.html">Prix des médicaments</a>
+<a href="/calcul-salaire-net-maroc">Calcul du salaire net</a>
+<a href="/simulateur-credit-maroc">Simulateur de crédit</a>
+<a href="/frais-notaire-maroc">Frais de notaire</a>
+<a href="/devis-artisans-maroc">Devis artisans</a>
+<a href="/devis-assurance-auto-maroc">Devis assurance auto</a>
+<a href="/taux-de-change-maroc">Taux de change</a>
+<a href="/horaires-train-maroc.html">Horaires de train</a>
+<a href="/horaires-autocar-ctm.html">Horaires autocar CTM</a>
+</div>
+</div>
+<div class="ag_footer_bottom">
+<span>&copy; 2011 - 2026 Annuaire Gratuit. Tous droits réservés.</span>
+<img src="https://www.annuaire-gratuit.ma/media/cmi-visa-mastercard.png" alt="Paiement sécurisé CMI, Visa et Mastercard" loading="lazy" decoding="async" height="28">
+</div>
+</div>
+</footer>
+</div>
+<script>
+(function () {
+var loaded = false;
+function loadChat() {
+if (loaded) { return; }
+loaded = true;
+window.Tawk_API = window.Tawk_API || {};
+window.Tawk_LoadStart = new Date();
+var s = document.createElement('script');
+s.async = true;
+s.src = 'https://embed.tawk.to/58b2cddaf2d6c72a53533348/default';
+s.charset = 'UTF-8';
+s.setAttribute('crossorigin', '*');
+document.body.appendChild(s);
+}
+['scroll', 'pointerdown', 'keydown', 'touchstart'].forEach(function (e) { window.addEventListener(e, loadChat, { once: true, passive: true }); });
+setTimeout(loadChat, 9000);
+})();
+function trackAction(pId, actionType, source) {
+source = source === undefined ? '' : source;
+var id = parseInt(pId, 10);
+if (!id || !/^[a-z_]+$/.test(actionType)) { return; }
+var body = new URLSearchParams({ pid: String(id), action_type: actionType });
+if (source) { body.append('src', source); }
+try { fetch('/ajax/ptrack.php', { method: 'POST', body: body, keepalive: true, credentials: 'same-origin' }); } catch (e) {}
+if (typeof gtag === 'function') {
+var p = {}; p[source === 'post' ? 'post_id' : 'pharmacy_id'] = id;
+// GA4 : noms d'événements des offres (identifiant de fiche uniquement, aucune donnée personnelle)
+var gaNames = { url: 'website_click', whatsapp: 'whatsapp_click', call: 'phone_click', appointment: 'appointment_click' };
+var gaName = gaNames[actionType] || (actionType.indexOf('social_') === 0 ? 'social_click' : actionType);
+if (source === 'post') { p.listing_id = id; p.placement = 'listing_page'; if (gaName === 'social_click') { p.network = actionType.substr(7); } }
+gtag('event', gaName, p);
+}
+}
+</script>
+<div id="ag-ret-context" hidden
+data-controller="Pharmacy"
+data-action="index"
+data-region-id="19" data-city="Mohammedia"		data-api="/mon-compte/api/state"
+data-login="/mon-compte/connexion.html"></div>
+<link href="/templates/ag/css/retention.css?v=1792333101" rel="stylesheet" type="text/css">
+<script src="/javascript/retention/retention.js?v=1792333099" defer></script>
+</body>
+</html>
