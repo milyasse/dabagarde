@@ -3,10 +3,10 @@ const env = import.meta.env;
 
 export const CONFIG = {
   dataUrl: (env.VITE_DATA_URL as string | undefined) || `${import.meta.env.BASE_URL}data`,
-  tileUrl: (env.VITE_TILE_URL as string | undefined) || 'https://tile.openstreetmap.org/{z}/{x}/{y}.png',
+  tileUrl: (env.VITE_TILE_URL as string | undefined) || 'https://{s}.basemaps.cartocdn.com/rastertiles/voyager/{z}/{x}/{y}{r}.png',
   tileAttribution:
     (env.VITE_TILE_ATTRIBUTION as string | undefined) ||
-    '&copy; <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a>',
+    '&copy; <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
   // OSRM (serveurs FOSSGIS, OpenStreetMap Allemagne) : voiture et piéton
   osrmCarUrl: (env.VITE_OSRM_CAR_URL as string | undefined) || 'https://routing.openstreetmap.de/routed-car',
   osrmFootUrl: (env.VITE_OSRM_FOOT_URL as string | undefined) || 'https://routing.openstreetmap.de/routed-foot',

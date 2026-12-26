@@ -90,8 +90,8 @@ export function SourceStatus(props: {
 
         <section className="mt-5 space-y-2 text-sm">
           <h3 className="font-extrabold">{tr('Confidentialité')}</h3>
-          <p>{tr('Votre position reste dans votre navigateur. Elle n’est transmise qu’aux services nécessaires : OpenStreetMap (fond de carte), OSRM (itinéraire, seulement à la demande) et Nominatim (seulement si vous cherchez une adresse). Elle n’est jamais enregistrée.')}</p>
-          <p className="text-xs text-muted">Fond de carte © contributeurs OpenStreetMap · Itinéraires OSRM (FOSSGIS / Project OSRM) · Géocodage Nominatim.</p>
+          <p>{tr('Votre position reste dans votre navigateur. Elle n’est transmise qu’aux services nécessaires : CARTO (fond de carte, données OpenStreetMap), OSRM (itinéraire, seulement à la demande) et Nominatim (seulement si vous cherchez une adresse). Elle n’est jamais enregistrée.')}</p>
+          <p className="text-xs text-muted">Fond de carte © CARTO, données © contributeurs OpenStreetMap · Itinéraires OSRM (FOSSGIS / Project OSRM) · Géocodage Nominatim.</p>
         </section>
 
         <section className="mt-5 space-y-1 border-t border-line pt-4 text-sm">

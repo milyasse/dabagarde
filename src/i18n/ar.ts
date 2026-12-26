@@ -33,7 +33,7 @@ export const AR: Record<string, string> = {
   'La pharmacie de garde, maintenant.': 'صيدلية الحراسة، دابا.',
   'Listes datées et sourcées ; appelez toujours avant de vous déplacer.': 'لوائح مؤرخة ومحددة المصدر؛ اتصلوا دائما قبل التنقل.',
   'Urgence vitale : 141 (SAMU) · 15 (Protection civile)': 'حالة خطيرة: 141 (الإسعاف الطبي) · 15 (الوقاية المدنية)',
-  'Fonds de carte et base géographique © les contributeurs d’OpenStreetMap (ODbL). Itinéraires : OSRM.': 'الخرائط والقاعدة الجغرافية © مساهمو OpenStreetMap (ODbL). المسارات: OSRM.',
+  'Données cartographiques et base géographique © les contributeurs d’OpenStreetMap (ODbL). Fond de carte : CARTO. Itinéraires : OSRM.': 'المعطيات الخرائطية والقاعدة الجغرافية © مساهمو OpenStreetMap (ODbL). الخريطة: CARTO. المسارات: OSRM.',
   'Code source': 'الشفرة المصدرية',
 
   // --- Accueil
@@ -408,7 +408,7 @@ export const AR: Record<string, string> = {
   'Aucune collecte publiée pour l’instant.': 'لا يوجد أي تجميع منشور حاليا.',
   'Active': 'نشيط',
   'Désactivée': 'معطل',
-  'Votre position reste dans votre navigateur. Elle n’est transmise qu’aux services nécessaires : OpenStreetMap (fond de carte), OSRM (itinéraire, seulement à la demande) et Nominatim (seulement si vous cherchez une adresse). Elle n’est jamais enregistrée.': 'يبقى موقعكم في متصفحكم. لا يُرسل إلا إلى الخدمات الضرورية: OpenStreetMap (الخريطة)، وOSRM (المسار، عند الطلب فقط) وNominatim (فقط إذا بحثتم عن عنوان). لا يُحفظ أبدا.',
+  'Votre position reste dans votre navigateur. Elle n’est transmise qu’aux services nécessaires : CARTO (fond de carte, données OpenStreetMap), OSRM (itinéraire, seulement à la demande) et Nominatim (seulement si vous cherchez une adresse). Elle n’est jamais enregistrée.': 'يبقى موقعكم في متصفحكم. لا يُرسل إلا إلى الخدمات الضرورية: CARTO (الخريطة، بمعطيات OpenStreetMap)، وOSRM (المسار، عند الطلب فقط) وNominatim (فقط إذا بحثتم عن عنوان). لا يُحفظ أبدا.',
   'À propos': 'حول التطبيق',
   'Version de l’application': 'إصدار التطبيق',
   'Données de garde': 'معطيات الحراسة',

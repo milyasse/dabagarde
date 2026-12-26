@@ -54,7 +54,7 @@ Aucune clé n'est nécessaire. Les services publics utilisés peuvent être remp
 
 | Service | Usage | Coût | Politique d'usage |
 |---|---|---|---|
-| Tuiles OpenStreetMap | fond de carte | gratuit | usage raisonnable + attribution |
+| Tuiles CARTO Voyager (données OpenStreetMap) | fond de carte | gratuit en usage non commercial (jusqu’à 75 000 affichages de carte par mois) | attribution ; licence payante en cas d’usage commercial (publicité) |
 | OSRM (routing.openstreetmap.de, secours router.project-osrm.org) | itinéraires à la demande | gratuit | usage raisonnable, pas de calcul massif |
 | Nominatim | adresse de départ (à la validation, jamais à la frappe) | gratuit | ≤ 1 requête/s, cache |
 | GitHub Actions / Pages | collecte + hébergement | gratuit (dépôt public) | quotas GitHub |
