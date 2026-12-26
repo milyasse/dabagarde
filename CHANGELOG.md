@@ -7,6 +7,7 @@
 - **Résultats introuvables quand le fichier de la veille manque** : un fichier absent servi en page HTML (repli de l'hébergeur ou du serveur de prévisualisation) était lu comme « Données de garde illisibles ». Il est maintenant traité comme absent.
 - **Mohammedia** : le message de la source « liste pas encore disponible » est reconnu comme une liste vide, et non plus comme un changement de structure de la page.
 - Actions GitHub `checkout` et `setup-node` passées en v5 (Node 20 déprécié).
+- **Fond de carte** : OpenStreetMap France (noms de lieux en français quand ils existent), à la place des tuiles standard d'OpenStreetMap.
 - **Surveillance automatique** : ticket GitHub (et e-mail) si la collecte échoue deux fois de suite, si les données ont plus de 8 h ou si aucune source n'est lue ; fermeture automatique quand tout refonctionne.
 
 ## 2.0.0-alpha.1 — 22/10/2026 — Nouveaux services
