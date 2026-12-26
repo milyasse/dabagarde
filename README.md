@@ -54,7 +54,8 @@ Aucune clé n'est nécessaire. Les services publics utilisés peuvent être remp
 
 | Service | Usage | Coût | Politique d'usage |
 |---|---|---|---|
-| Tuiles OpenStreetMap France | fond de carte (noms en français) | gratuit | usage raisonnable + attribution ; serveur associatif, à remplacer par un fournisseur dédié si le trafic devient important |
+| Imagerie Esri World Imagery + libellés Esri | vue satellite (par défaut) | gratuit, sans clé | attribution Esri ; usage non commercial — licence ArcGIS à prévoir en cas d’usage commercial (publicité) |
+| Tuiles OpenStreetMap France | vue plan (noms en français) | gratuit | usage raisonnable + attribution ; serveur associatif, à remplacer par un fournisseur dédié si le trafic devient important |
 | OSRM (routing.openstreetmap.de, secours router.project-osrm.org) | itinéraires à la demande | gratuit | usage raisonnable, pas de calcul massif |
 | Nominatim | adresse de départ (à la validation, jamais à la frappe) | gratuit | ≤ 1 requête/s, cache |
 | GitHub Actions / Pages | collecte + hébergement | gratuit (dépôt public) | quotas GitHub |

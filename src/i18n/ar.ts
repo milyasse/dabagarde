@@ -33,7 +33,7 @@ export const AR: Record<string, string> = {
   'La pharmacie de garde, maintenant.': 'صيدلية الحراسة، دابا.',
   'Listes datées et sourcées ; appelez toujours avant de vous déplacer.': 'لوائح مؤرخة ومحددة المصدر؛ اتصلوا دائما قبل التنقل.',
   'Urgence vitale : 141 (SAMU) · 15 (Protection civile)': 'حالة خطيرة: 141 (الإسعاف الطبي) · 15 (الوقاية المدنية)',
-  'Données cartographiques et base géographique © les contributeurs d’OpenStreetMap (ODbL). Fond de carte : OpenStreetMap France. Itinéraires : OSRM.': 'المعطيات الخرائطية والقاعدة الجغرافية © مساهمو OpenStreetMap (ODbL). الخريطة: OpenStreetMap France. المسارات: OSRM.',
+  'Données cartographiques et base géographique © les contributeurs d’OpenStreetMap (ODbL). Vue satellite : Esri. Vue plan : OpenStreetMap France. Itinéraires : OSRM.': 'المعطيات الخرائطية والقاعدة الجغرافية © مساهمو OpenStreetMap (ODbL). صورة القمر الصناعي: Esri. الخريطة: OpenStreetMap France. المسارات: OSRM.',
   'Code source': 'الشفرة المصدرية',
 
   // --- Accueil
@@ -384,6 +384,8 @@ export const AR: Record<string, string> = {
   'Masquer les itinéraires': 'إخفاء المسارات',
   'Afficher les itinéraires': 'عرض المسارات',
   'Revenir à la position de départ': 'العودة إلى نقطة الانطلاق',
+  'Afficher le plan': 'عرض الخريطة',
+  'Afficher la vue satellite': 'عرض صورة القمر الصناعي',
   'Zoomer': 'تكبير',
   'Dézoomer': 'تصغير',
   'Touchez la carte pour choisir le départ': 'المسوا الخريطة لاختيار نقطة الانطلاق',
@@ -408,7 +410,7 @@ export const AR: Record<string, string> = {
   'Aucune collecte publiée pour l’instant.': 'لا يوجد أي تجميع منشور حاليا.',
   'Active': 'نشيط',
   'Désactivée': 'معطل',
-  'Votre position reste dans votre navigateur. Elle n’est transmise qu’aux services nécessaires : OpenStreetMap France (fond de carte), OSRM (itinéraire, seulement à la demande) et Nominatim (seulement si vous cherchez une adresse). Elle n’est jamais enregistrée.': 'يبقى موقعكم في متصفحكم. لا يُرسل إلا إلى الخدمات الضرورية: OpenStreetMap France (الخريطة)، وOSRM (المسار، عند الطلب فقط) وNominatim (فقط إذا بحثتم عن عنوان). لا يُحفظ أبدا.',
+  'Votre position reste dans votre navigateur. Elle n’est transmise qu’aux services nécessaires : Esri (vue satellite) ou OpenStreetMap France (vue plan), OSRM (itinéraire, seulement à la demande) et Nominatim (seulement si vous cherchez une adresse). Elle n’est jamais enregistrée.': 'يبقى موقعكم في متصفحكم. لا يُرسل إلا إلى الخدمات الضرورية: Esri (صورة القمر الصناعي) أو OpenStreetMap France (الخريطة)، وOSRM (المسار، عند الطلب فقط) وNominatim (فقط إذا بحثتم عن عنوان). لا يُحفظ أبدا.',
   'À propos': 'حول التطبيق',
   'Version de l’application': 'إصدار التطبيق',
   'Données de garde': 'معطيات الحراسة',

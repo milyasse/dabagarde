@@ -263,7 +263,7 @@ write({ path: 'confidentialite/', title: 'Confidentialité – DabaGarde', descr
 <p>DabaGarde fonctionne sans compte et sans publicité.</p>
 <h2>Votre position</h2><p>Si vous l’autorisez, votre position est utilisée sur votre appareil pour trier les pharmacies par distance. Elle est envoyée au service d’itinéraire (OSRM, serveurs d’OpenStreetMap) uniquement au moment du calcul d’un trajet, et au service de recherche d’adresse (Nominatim) si vous saisissez une adresse. Elle n’est pas conservée par DabaGarde et n’apparaît jamais dans l’adresse des pages.</p>
 <h2>Stockage sur l’appareil</h2><p>Vos favoris, vos dernières villes recherchées et vos réglages (rayon, mode de trajet) sont enregistrés uniquement dans votre navigateur. Vous pouvez les effacer en vidant les données du site.</p>
-<h2>Services tiers</h2><p>Fond de carte : OpenStreetMap France. Hébergement : GitHub Pages. Ces services reçoivent l’adresse IP technique nécessaire à l’affichage.</p>
+<h2>Services tiers</h2><p>Fonds de carte : Esri (vue satellite) et OpenStreetMap France (vue plan). Hébergement : GitHub Pages. Ces services reçoivent l’adresse IP technique nécessaire à l’affichage.</p>
 <h2>Signalements</h2><p>Les signalements envoyés via GitHub sont publics : n’y indiquez aucune donnée personnelle.</p>
 <p class="muted small">Dernière mise à jour : 22/10/2026.</p>` }, '0.3');
 
