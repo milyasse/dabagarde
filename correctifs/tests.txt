@@ -1,0 +1,404 @@
+
+> dabagarde@2.0.0-alpha.1 test
+> node --experimental-strip-types --no-warnings --test tests/*.test.ts
+
+TAP version 13
+# Subtest: collecteur : fichiers produits, statuts, aucune donnée inventée
+ok 1 - collecteur : fichiers produits, statuts, aucune donnée inventée
+  ---
+  duration_ms: 214.761454
+  type: 'test'
+  ...
+# Subtest: collecteur : deuxième passage idempotent (pas de doublons)
+ok 2 - collecteur : deuxième passage idempotent (pas de doublons)
+  ---
+  duration_ms: 419.754601
+  type: 'test'
+  ...
+# Subtest: collecteur : saisie manuelle fusionnée, contradiction détectée
+ok 3 - collecteur : saisie manuelle fusionnée, contradiction détectée
+  ---
+  duration_ms: 166.777081
+  type: 'test'
+  ...
+# Subtest: recherche : rayon, rang, filtre par type, expirées séparées
+ok 4 - recherche : rayon, rang, filtre par type, expirées séparées
+  ---
+  duration_ms: 142.382101
+  type: 'test'
+  ...
+# Subtest: compteurs par ville : actives et répartition par type
+ok 5 - compteurs par ville : actives et répartition par type
+  ---
+  duration_ms: 152.440183
+  type: 'test'
+  ...
+# Subtest: collecteur : tableau CSV à venir enrichi par les pharmacies connues
+ok 6 - collecteur : tableau CSV à venir enrichi par les pharmacies connues
+  ---
+  duration_ms: 316.443937
+  type: 'test'
+  ...
+# Subtest: OSM : on écarte cabinets, laboratoires, centres de santé, noms génériques et objets sans nom
+ok 7 - OSM : on écarte cabinets, laboratoires, centres de santé, noms génériques et objets sans nom
+  ---
+  duration_ms: 2.183331
+  type: 'test'
+  ...
+# Subtest: OSM : type déduit de l’opérateur déclaré, sinon du nom, sinon « statut non publié »
+ok 8 - OSM : type déduit de l’opérateur déclaré, sinon du nom, sinon « statut non publié »
+  ---
+  duration_ms: 0.547429
+  type: 'test'
+  ...
+# Subtest: OSM : téléphone normalisé, urgences et spécialités seulement si déclarées
+ok 9 - OSM : téléphone normalisé, urgences et spécialités seulement si déclarées
+  ---
+  duration_ms: 1.611315
+  type: 'test'
+  ...
+# Subtest: OSM : doublons (même nom, < 300 m) fusionnés, nom le plus descriptif conservé
+ok 10 - OSM : doublons (même nom, < 300 m) fusionnés, nom le plus descriptif conservé
+  ---
+  duration_ms: 1.087404
+  type: 'test'
+  ...
+# Subtest: Liste officielle : noms lisibles
+ok 11 - Liste officielle : noms lisibles
+  ---
+  duration_ms: 0.524762
+  type: 'test'
+  ...
+# Subtest: Données réelles (OSM 21/10/2026 + ministère) : fusion, aucune garde sans source officielle
+ok 12 - Données réelles (OSM 21/10/2026 + ministère) : fusion, aucune garde sans source officielle
+  ---
+  duration_ms: 1499.136316
+  type: 'test'
+  ...
+# Subtest: Saisie manuelle : garde et horaires vérifiés uniquement avec source et date
+ok 13 - Saisie manuelle : garde et horaires vérifiés uniquement avec source et date
+  ---
+  duration_ms: 989.293851
+  type: 'test'
+  ...
+# Subtest: Recherche : filtres, rayon, tri croissant/décroissant, sans position à part
+ok 14 - Recherche : filtres, rayon, tri croissant/décroissant, sans position à part
+  ---
+  duration_ms: 911.184986
+  type: 'test'
+  ...
+# Subtest: Un établissement sans information reste sans information
+ok 15 - Un établissement sans information reste sans information
+  ---
+  duration_ms: 0.296141
+  type: 'test'
+  ...
+# Subtest: i18n : toutes les clés ont une traduction arabe
+ok 16 - i18n : toutes les clés ont une traduction arabe
+  ---
+  duration_ms: 13.479052
+  type: 'test'
+  ...
+# Subtest: i18n : les variables {x} sont conservées dans la traduction
+ok 17 - i18n : les variables {x} sont conservées dans la traduction
+  ---
+  duration_ms: 1.327436
+  type: 'test'
+  ...
+# Subtest: ministère : clés de commune et de délégation
+ok 18 - ministère : clés de commune et de délégation
+  ---
+  duration_ms: 1.514657
+  type: 'test'
+  ...
+# Subtest: ministère : mots significatifs du nom (My → Moulay, VI → 6, Med → Mohamed)
+ok 19 - ministère : mots significatifs du nom (My → Moulay, VI → 6, Med → Mohamed)
+  ---
+  duration_ms: 1.232776
+  type: 'test'
+  ...
+# Subtest: ministère : la commune est située par la base géographique, sinon par la délégation
+ok 20 - ministère : la commune est située par la base géographique, sinon par la délégation
+  ---
+  duration_ms: 0.771606
+  type: 'test'
+  ...
+# Subtest: ministère : rattachement prudent à OpenStreetMap
+ok 21 - ministère : rattachement prudent à OpenStreetMap
+  ---
+  duration_ms: 1.541589
+  type: 'test'
+  ...
+# Subtest: slugify : accents, apostrophes, espaces
+ok 22 - slugify : accents, apostrophes, espaces
+  ---
+  duration_ms: 5.698737
+  type: 'test'
+  ...
+# Subtest: normalizeQuery ignore accents et ponctuation
+ok 23 - normalizeQuery ignore accents et ponctuation
+  ---
+  duration_ms: 0.307973
+  type: 'test'
+  ...
+# Subtest: searchLocalities : ville d’abord, puis quartiers ; insensible aux accents
+ok 24 - searchLocalities : ville d’abord, puis quartiers ; insensible aux accents
+  ---
+  duration_ms: 1.455533
+  type: 'test'
+  ...
+# Subtest: coverageAt : couverte, proche, non couverte
+ok 25 - coverageAt : couverte, proche, non couverte
+  ---
+  duration_ms: 0.604671
+  type: 'test'
+  ...
+# Subtest: externalLinks : lien vers la page d’origine si elle existe, sinon recherche web
+ok 26 - externalLinks : lien vers la page d’origine si elle existe, sinon recherche web
+  ---
+  duration_ms: 0.310699
+  type: 'test'
+  ...
+# Subtest: temporalStatus : jamais « ouverte », période publiée respectée
+ok 27 - temporalStatus : jamais « ouverte », période publiée respectée
+  ---
+  duration_ms: 38.199728
+  type: 'test'
+  ...
+# Subtest: qualité : téléphone, coordonnées, précision, doublons
+ok 28 - qualité : téléphone, coordonnées, précision, doublons
+  ---
+  duration_ms: 1.218841
+  type: 'test'
+  ...
+# Subtest: nettoyage : libellé de rubrique à la place de l’adresse, nom incomplet signalé
+ok 29 - nettoyage : libellé de rubrique à la place de l’adresse, nom incomplet signalé
+  ---
+  duration_ms: 0.323679
+  type: 'test'
+  ...
+# Subtest: Haversine : Rabat (gare Agdal) → Témara centre ≈ 9 km
+ok 30 - Haversine : Rabat (gare Agdal) → Témara centre ≈ 9 km
+  ---
+  duration_ms: 1.402261
+  type: 'test'
+  ...
+# Subtest: Haversine : distance nulle et symétrie
+ok 31 - Haversine : distance nulle et symétrie
+  ---
+  duration_ms: 0.230521
+  type: 'test'
+  ...
+# Subtest: Haversine : 1° de latitude ≈ 111,2 km
+ok 32 - Haversine : 1° de latitude ≈ 111,2 km
+  ---
+  duration_ms: 0.184334
+  type: 'test'
+  ...
+# Subtest: filtrage par rayon + classement croissant + rangs 1..n
+ok 33 - filtrage par rayon + classement croissant + rangs 1..n
+  ---
+  duration_ms: 0.876368
+  type: 'test'
+  ...
+# Subtest: coordonnées (0,0) ou hors bornes rejetées
+ok 34 - coordonnées (0,0) ou hors bornes rejetées
+  ---
+  duration_ms: 0.165022
+  type: 'test'
+  ...
+# Subtest: format des distances
+ok 35 - format des distances
+  ---
+  duration_ms: 0.175003
+  type: 'test'
+  ...
+# Subtest: parseFrenchDate
+ok 36 - parseFrenchDate
+  ---
+  duration_ms: 1.113472
+  type: 'test'
+  ...
+# Subtest: date du Maroc calculée par fuseau (pas de décalage en dur)
+ok 37 - date du Maroc calculée par fuseau (pas de décalage en dur)
+  ---
+  duration_ms: 15.78117
+  type: 'test'
+  ...
+# Subtest: plages horaires publiées
+ok 38 - plages horaires publiées
+  ---
+  duration_ms: 1.010171
+  type: 'test'
+  ...
+# Subtest: classification du type de garde
+ok 39 - classification du type de garde
+  ---
+  duration_ms: 0.923254
+  type: 'test'
+  ...
+# Subtest: téléphones marocains : normalisation, masqués refusés
+ok 40 - téléphones marocains : normalisation, masqués refusés
+  ---
+  duration_ms: 0.444937
+  type: 'test'
+  ...
+# Subtest: liste Témara : date « mise à jour le », 3 entrées, quartiers, coordonnées
+ok 41 - liste Témara : date « mise à jour le », 3 entrées, quartiers, coordonnées
+  ---
+  duration_ms: 5.075899
+  type: 'test'
+  ...
+# Subtest: liste Rabat : date tirée du titre « Aujourd’hui … »
+ok 42 - liste Rabat : date tirée du titre « Aujourd’hui … »
+  ---
+  duration_ms: 2.805012
+  type: 'test'
+  ...
+# Subtest: liste Salé vide signalée comme vide (pas une erreur de parseur)
+ok 43 - liste Salé vide signalée comme vide (pas une erreur de parseur)
+  ---
+  duration_ms: 0.347341
+  type: 'test'
+  ...
+# Subtest: fiche : téléphone (1er lien tel:), coordonnées, historique trié
+ok 44 - fiche : téléphone (1er lien tel:), coordonnées, historique trié
+  ---
+  duration_ms: 1.616444
+  type: 'test'
+  ...
+# Subtest: fiche JSON-LD prioritaire
+ok 45 - fiche JSON-LD prioritaire
+  ---
+  duration_ms: 0.565672
+  type: 'test'
+  ...
+# Subtest: fiche sans téléphone ni coordonnées : null, rien d’inventé
+ok 46 - fiche sans téléphone ni coordonnées : null, rien d’inventé
+  ---
+  duration_ms: 0.716608
+  type: 'test'
+  ...
+# Subtest: historique : lignes invalides ignorées
+ok 47 - historique : lignes invalides ignorées
+  ---
+  duration_ms: 0.245728
+  type: 'test'
+  ...
+# Subtest: statut : liste datée du jour + historique → Confirmée (confiance moyenne)
+ok 48 - statut : liste datée du jour + historique → Confirmée (confiance moyenne)
+  ---
+  duration_ms: 0.743815
+  type: 'test'
+  ...
+# Subtest: statut : page périmée et pas d’historique → À confirmer
+ok 49 - statut : page périmée et pas d’historique → À confirmer
+  ---
+  duration_ms: 0.310026
+  type: 'test'
+  ...
+# Subtest: statut : page datée mais collectée un autre jour → pas de confirmation par la liste
+ok 50 - statut : page datée mais collectée un autre jour → pas de confirmation par la liste
+  ---
+  duration_ms: 0.268717
+  type: 'test'
+  ...
+# Subtest: statut : deux sources en désaccord → Sources contradictoires
+ok 51 - statut : deux sources en désaccord → Sources contradictoires
+  ---
+  duration_ms: 0.331441
+  type: 'test'
+  ...
+# Subtest: statut : deux sources datées concordantes → confiance élevée
+ok 52 - statut : deux sources datées concordantes → confiance élevée
+  ---
+  duration_ms: 0.391365
+  type: 'test'
+  ...
+# Subtest: expiration : fin publiée passée → Expirée
+ok 53 - expiration : fin publiée passée → Expirée
+  ---
+  duration_ms: 0.355813
+  type: 'test'
+  ...
+# Subtest: expiration : garde de jour 9h-23h après 23h → Expirée
+ok 54 - expiration : garde de jour 9h-23h après 23h → Expirée
+  ---
+  duration_ms: 1.067561
+  type: 'test'
+  ...
+# Subtest: sélection : garde de nuit de la veille incluse le matin, exclue des gardes de jour
+ok 55 - sélection : garde de nuit de la veille incluse le matin, exclue des gardes de jour
+  ---
+  duration_ms: 0.807895
+  type: 'test'
+  ...
+# Subtest: sélection : fenêtre publiée qui ne couvre pas la date → exclue
+ok 56 - sélection : fenêtre publiée qui ne couvre pas la date → exclue
+  ---
+  duration_ms: 0.146376
+  type: 'test'
+  ...
+# Subtest: doublons : même pharmacie, noms écrits différemment → fusion des sources
+ok 57 - doublons : même pharmacie, noms écrits différemment → fusion des sources
+  ---
+  duration_ms: 1.645986
+  type: 'test'
+  ...
+# Subtest: doublons : homonymes éloignés de plusieurs km → non fusionnés
+ok 58 - doublons : homonymes éloignés de plusieurs km → non fusionnés
+  ---
+  duration_ms: 0.42757
+  type: 'test'
+  ...
+# Subtest: similarité de noms
+ok 59 - similarité de noms
+  ---
+  duration_ms: 0.209899
+  type: 'test'
+  ...
+# Subtest: couleurs de rang : 1 vert foncé, 2 vert clair, 3 bleu, 4 orange, 5 violet, 6+ distinctes
+ok 60 - couleurs de rang : 1 vert foncé, 2 vert clair, 3 bleu, 4 orange, 5 violet, 6+ distinctes
+  ---
+  duration_ms: 0.192697
+  type: 'test'
+  ...
+# Subtest: structure réelle observée (cartes ag_pharmacy_card, 13/10/2026)
+ok 61 - structure réelle observée (cartes ag_pharmacy_card, 13/10/2026)
+  ---
+  duration_ms: 2.513758
+  type: 'test'
+  ...
+# Subtest: import CSV d’un tableau de garde officiel (jours à venir)
+ok 62 - import CSV d’un tableau de garde officiel (jours à venir)
+  ---
+  duration_ms: 6.637824
+  type: 'test'
+  ...
+# Subtest: guidepharmacies : planning hebdomadaire, jours, types, centre de quartier
+ok 63 - guidepharmacies : planning hebdomadaire, jours, types, centre de quartier
+  ---
+  duration_ms: 11.336892
+  type: 'test'
+  ...
+# Subtest: guidepharmacies : fiche (adresse + téléphone)
+ok 64 - guidepharmacies : fiche (adresse + téléphone)
+  ---
+  duration_ms: 1.120321
+  type: 'test'
+  ...
+# Subtest: fusion : position exacte prioritaire sur le centre de quartier, pas de faux conflit de fin de garde
+ok 65 - fusion : position exacte prioritaire sur le centre de quartier, pas de faux conflit de fin de garde
+  ---
+  duration_ms: 0.811654
+  type: 'test'
+  ...
+1..65
+# tests 65
+# suites 0
+# pass 65
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3607.713891
