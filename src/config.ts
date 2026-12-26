@@ -8,10 +8,10 @@ export const CONFIG = {
     (env.VITE_TILE_ATTRIBUTION as string | undefined) ||
     '&copy; <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a> · fond <a href="https://www.openstreetmap.fr/">OpenStreetMap France</a>',
   // Vue satellite (par défaut) : imagerie Esri World Imagery + libellés et routes Esri, sans clé.
-  satelliteUrl: (env.VITE_SATELLITE_URL as string | undefined) || 'https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
+  satelliteUrl: (env.VITE_SATELLITE_URL as string | undefined) || 'https://services.arcgisonline.com/arcgis/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}',
   satelliteLabelUrls: [
-    'https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}',
-    'https://server.arcgisonline.com/ArcGIS/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',
+    'https://services.arcgisonline.com/arcgis/rest/services/Reference/World_Transportation/MapServer/tile/{z}/{y}/{x}',
+    'https://services.arcgisonline.com/arcgis/rest/services/Reference/World_Boundaries_and_Places/MapServer/tile/{z}/{y}/{x}',
   ],
   satelliteAttribution:
     'Imagerie &copy; <a href="https://www.esri.com/">Esri</a>, Maxar, Earthstar Geographics · libellés &copy; Esri · données &copy; <a href="https://www.openstreetmap.org/copyright">contributeurs OpenStreetMap</a>',

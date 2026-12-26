@@ -282,6 +282,26 @@ await section('Urgence, WhatsApp et arabe', async () => {
   await ctx.close();
 });
 
+await section('Fond de carte', async () => {
+  const ctx = await browser.newContext({ ...mobile });
+  const page = await ctx.newPage();
+  await page.goto(URL + '?ville=rabat', { waitUntil: 'networkidle' });
+  await page.getByRole('tab', { name: 'Carte' }).click();
+  await page.locator('.leaflet-container').waitFor({ timeout: 20000 });
+  const sat = await page.locator('img.leaflet-tile[src*="World_Imagery"]').count();
+  check(sat > 0 && (await page.getByRole('button', { name: 'Afficher le plan' }).count()) === 1, `fond par défaut : satellite (${sat} tuiles)`);
+  await page.screenshot({ path: `${OUT}/17-satellite.png` });
+  await page.getByRole('button', { name: 'Afficher le plan' }).click();
+  await wait(1500);
+  check((await page.locator('img.leaflet-tile[src*="openstreetmap.fr"]').count()) > 0, 'bouton de la carte : passage à la vue plan');
+  await page.getByRole('button', { name: 'Sources et réglages' }).first().click();
+  const planBtn = page.getByRole('button', { name: 'Plan', exact: true });
+  check((await planBtn.getAttribute('aria-pressed')) === 'true', 'réglages : choix « Plan » mémorisé');
+  await page.getByRole('button', { name: 'Satellite', exact: true }).click();
+  check((await page.getByRole('button', { name: 'Satellite', exact: true }).getAttribute('aria-pressed')) === 'true', 'réglages : retour au satellite');
+  await ctx.close();
+});
+
 await section('Ordinateur', async () => {
   const ctx = await browser.newContext({ viewport: { width: 1440, height: 900 }, locale: 'fr-FR', timezoneId: 'Africa/Casablanca' });
   const page = await ctx.newPage();

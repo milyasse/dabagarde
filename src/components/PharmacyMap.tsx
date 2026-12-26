@@ -11,12 +11,7 @@ import { rankColor } from '../utils/colors.ts';
 import type { RouteResult } from '../services/routing.ts';
 import type { Origin } from './SearchPanel.tsx';
 import { CloseIcon, ExpandIcon, GpsIcon, MapIcon, RouteIcon } from './icons.tsx';
-
-type BaseMap = 'satellite' | 'plan';
-const BASE_KEY = 'dg.carte.fond';
-function readBase(): BaseMap {
-  try { return localStorage.getItem(BASE_KEY) === 'plan' ? 'plan' : 'satellite'; } catch { return 'satellite'; }
-}
+import { getBaseMap, onBaseMapChange, setBaseMap, type BaseMap } from '../utils/baseMap.ts';
 
 /** Élément affichable sur la carte : une pharmacie ou un établissement de santé. */
 export interface MapItem {
@@ -95,10 +90,10 @@ export function PharmacyMap(props: {
   const [hint, setHint] = useState(false);
   const fullRef = useRef(false);
   // Fond de carte : vue satellite par défaut, vue plan au choix (mémorisée sur l'appareil)
-  const [base, setBase] = useState<BaseMap>(readBase);
+  const [base, setBase] = useState<BaseMap>(getBaseMap);
+  useEffect(() => onBaseMapChange(setBase), []);
   const baseLayers = useRef<{ satellite: L.LayerGroup; plan: L.TileLayer } | null>(null);
   useEffect(() => {
-    try { localStorage.setItem(BASE_KEY, base); } catch { /* stockage indisponible : choix non mémorisé */ }
     const m = map.current, l = baseLayers.current;
     if (!m || !l) return;
     const [on, off] = base === 'plan' ? [l.plan, l.satellite] : [l.satellite, l.plan];
@@ -126,7 +121,7 @@ export function PharmacyMap(props: {
       ...CONFIG.satelliteLabelUrls.map((u) => L.tileLayer(u, { ...tileOpts, maxNativeZoom: 18 })),
     ]);
     baseLayers.current = { satellite, plan };
-    (readBase() === 'plan' ? plan : satellite).addTo(m);
+    (getBaseMap() === 'plan' ? plan : satellite).addTo(m);
     const node = el.current;
     let hintTimer: ReturnType<typeof setTimeout> | undefined;
     let hintsShown = 0; // l'aide « deux doigts » n'apparaît que quelques fois
@@ -301,7 +296,7 @@ export function PharmacyMap(props: {
           title={tr(props.routesShown ? 'Masquer les itinéraires' : 'Afficher les itinéraires')} aria-label={tr(props.routesShown ? 'Masquer les itinéraires' : 'Afficher les itinéraires')}>
           <RouteIcon size={20} />
         </button>
-        <button type="button" onClick={() => setBase((v) => (v === 'satellite' ? 'plan' : 'satellite'))} className="rounded-xl bg-white p-2.5 text-brand-700 shadow-md"
+        <button type="button" onClick={() => setBaseMap(base === 'satellite' ? 'plan' : 'satellite')} className="rounded-xl bg-white p-2.5 text-brand-700 shadow-md"
           title={tr(base === 'satellite' ? 'Afficher le plan' : 'Afficher la vue satellite')} aria-label={tr(base === 'satellite' ? 'Afficher le plan' : 'Afficher la vue satellite')}>
           <MapIcon size={20} />
         </button>
