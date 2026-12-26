@@ -1,8 +1,8 @@
 branche: satellite
-commit: 213c32339e5e874e510518cde14d1682b16d6f3d
-date: 2026-12-26T19:34:10Z
+commit: 813fdcbc76cbb06a8a0a15648f14359737cd3473
+date: 2026-12-26T19:37:28Z
 types: success
 tests: success
 secrets: success
 build: success
-interface: success
+interface: failure
