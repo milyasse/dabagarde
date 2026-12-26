@@ -119,6 +119,11 @@ test('liste Salé vide signalée comme vide (pas une erreur de parseur)', () => 
   assert.equal(p.entries.length, 0);
   assert.equal(p.emptyNotice, true);
 });
+test('liste pas encore publiée par la source : vide, pas une erreur de parseur', () => {
+  const p = parseListing('<html><body><h1>Pharmacie de garde à Mohammedia</h1><p>La liste de garde de Mohammedia n&#39;est pas encore disponible pour aujourd&#39;hui.</p></body></html>');
+  assert.equal(p.entries.length, 0);
+  assert.equal(p.emptyNotice, true);
+});
 test('fiche : téléphone (1er lien tel:), coordonnées, historique trié', () => {
   const d = parseDetail(fx('www.annuaire-gratuit.ma_pharmacie-labchir-s238109.html'));
   assert.equal(d.phone, '+212537642950');

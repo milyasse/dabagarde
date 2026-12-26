@@ -19,6 +19,8 @@ async function getJson<T>(url: string, signal?: AbortSignal): Promise<T | null> 
     throw new DataError('Impossible de charger les données de garde (réseau indisponible).');
   }
   if (res.status === 404) return null;
+  // fichier absent servi en page HTML (hébergeur ou serveur de prévisualisation avec repli SPA) : absent, pas illisible
+  if ((res.headers.get('content-type') ?? '').includes('text/html')) return null;
   if (!res.ok) throw new DataError(`Données de garde indisponibles (HTTP ${res.status}).`);
   try {
     return (await res.json()) as T;

@@ -1,6 +1,13 @@
 # Historique des versions
 
 
+## 2.0.0-alpha.2 — 26/12/2026 — Correctifs
+
+- **Collecte arrêtée du 28/11 au 26/12** : les tests du collecteur utilisaient des pages modèles d'octobre ; passé 60 jours, elles sortaient de la fenêtre de conservation, « npm test » échouait et bloquait chaque collecte. Les tests tournent désormais à date figée (`--now`). Collecte relancée le 26/12 : 26 villes publient des gardes.
+- **Résultats introuvables quand le fichier de la veille manque** : un fichier absent servi en page HTML (repli de l'hébergeur ou du serveur de prévisualisation) était lu comme « Données de garde illisibles ». Il est maintenant traité comme absent.
+- **Mohammedia** : le message de la source « liste pas encore disponible » est reconnu comme une liste vide, et non plus comme un changement de structure de la page.
+- Actions GitHub `checkout` et `setup-node` passées en v5 (Node 20 déprécié).
+
 ## 2.0.0-alpha.1 — 22/10/2026 — Nouveaux services
 
 - **Bouton « Urgence »** visible sur tous les écrans : SAMU 141, Protection civile 15, Police 19, Gendarmerie royale 177, Centre antipoison 0801 000 180, composables d'un geste.
