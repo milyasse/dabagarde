@@ -97,6 +97,16 @@ manual/                   saisie manuelle de tableaux officiels
 .github/workflows/        collecte planifiée + déploiement Pages
 ```
 
+## Surveillance
+
+Le workflow **Surveillance** (`.github/workflows/surveillance.yml`) tourne toutes les 6 heures et après chaque collecte. Il ouvre un ticket GitHub « Surveillance : collecte ou déploiement en échec » (donc un e-mail au propriétaire du dépôt) quand :
+
+- la collecte ou la base géographique échoue deux fois de suite ;
+- les données de garde publiées ont plus de 8 heures ;
+- aucune source n'a pu être lue lors de la dernière collecte.
+
+Un seul ticket est ouvert tant que le problème dure ; il se ferme tout seul quand tout refonctionne. Activez les notifications du dépôt (« Watch » → « Issues » au minimum) pour recevoir l'e-mail.
+
 ## Tests
 
 `npm test` (59 tests, Node `node:test`, sans dépendance ni réseau) couvre : Haversine, filtrage par rayon, classement et rangs, dates/fuseau/plages horaires, types de garde, téléphones, parseurs liste/fiche, statuts de fiabilité, expiration, gardes de nuit de la veille, doublons et contradictions, collecteur de bout en bout, couleurs de rang.

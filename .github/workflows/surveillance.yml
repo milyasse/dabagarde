@@ -1,0 +1,84 @@
+name: Surveillance
+
+# Prévient le propriétaire du dépôt (ticket GitHub, donc notification e-mail) quand :
+#  - la collecte et le déploiement échouent ;
+#  - les données de garde publiées ont plus de 8 heures ;
+#  - la base géographique hebdomadaire échoue.
+# Le ticket est fermé automatiquement quand tout refonctionne.
+
+on:
+  workflow_run:
+    workflows: ['Collecte et déploiement', 'Base géographique']
+    types: [completed]
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+  actions: read
+
+concurrency:
+  group: surveillance
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: État de la collecte et fraîcheur des données
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -u
+          TITLE="Surveillance : collecte ou déploiement en échec"
+          problems=""
+
+          # 1. Deux dernières exécutions terminées de chaque workflow : alerte si les deux ont échoué
+          #    (un échec isolé, réseau ou source momentanément indisponible, ne déclenche rien)
+          for wf in deploy.yml geo.yml; do
+            runs=$(gh run list -R "$GITHUB_REPOSITORY" -w "$wf" -b main -s completed -L 2 --json conclusion,url \
+              -q '[.[] | select(.conclusion != "cancelled" and .conclusion != "skipped")] | map("\(.conclusion)|\(.url)") | join(" ")' 2>/dev/null || true)
+            n_fail=$(echo "$runs" | tr ' ' '\n' | grep -c '^failure|' || true)
+            if [ "$n_fail" -ge 2 ]; then
+              url=$(echo "$runs" | tr ' ' '\n' | head -1 | cut -d'|' -f2)
+              problems="${problems}- \`${wf}\` : deux échecs de suite (dernier : ${url})\n"
+            fi
+          done
+
+          # 2. Fraîcheur de status.json (heure de la dernière collecte publiée)
+          gen=$(node -e "console.log(require('./public/data/status.json').generatedAt)" 2>/dev/null || echo "")
+          if [ -z "$gen" ]; then
+            problems="${problems}- \`public/data/status.json\` illisible ou absent\n"
+          else
+            age_h=$(( ( $(date -u +%s) - $(date -u -d "$gen" +%s) ) / 3600 ))
+            echo "Dernière collecte : $gen (il y a ${age_h} h)"
+            ok=$(node -e "const s=require('./public/data/status.json');console.log(s.runs.filter(r=>r.ok).length)")
+            if [ "$ok" -eq 0 ]; then
+              problems="${problems}- Aucune source de garde lue correctement lors de la dernière collecte\n"
+            fi
+            if [ "$age_h" -ge 8 ]; then
+              problems="${problems}- Données de garde vieilles de ${age_h} h (dernière collecte : ${gen})\n"
+            fi
+          fi
+
+          existing=$(gh issue list -R "$GITHUB_REPOSITORY" --state open --search "\"$TITLE\" in:title" --json number -q '.[0].number' 2>/dev/null || true)
+
+          if [ -n "$problems" ]; then
+            body=$(printf "La surveillance automatique a détecté un problème le %s (UTC) :\n\n%b\nJournaux : %s/actions\n\nCe ticket se ferme tout seul quand la collecte et le déploiement refonctionnent." \
+              "$(date -u '+%d/%m/%Y %H:%M')" "$problems" "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY")
+            # un seul ticket (une seule notification) tant que le problème dure
+            if [ -z "$existing" ]; then
+              gh issue create -R "$GITHUB_REPOSITORY" --title "$TITLE" --body "$body"
+            fi
+            echo "Problème signalé"
+          elif [ -n "$existing" ]; then
+            gh issue close "$existing" -R "$GITHUB_REPOSITORY" --comment "Tout refonctionne : dernière collecte publiée le ${gen} (UTC)."
+            echo "Ticket fermé"
+          else
+            echo "Tout fonctionne"
+          fi
