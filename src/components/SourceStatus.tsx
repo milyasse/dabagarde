@@ -1,6 +1,4 @@
-import { useEffect, useState } from 'react';
 import { tr } from '../i18n/index.tsx';
-import { getBaseMap, onBaseMapChange, setBaseMap, type BaseMap } from '../utils/baseMap.ts';
 import type { CollectorStatus } from '../shared/types.ts';
 import { CITY_NAME, CONNECTORS } from '../shared/connectors/registry.ts';
 import { formatMoroccoDateTime, formatShortDate } from '../shared/dates.ts';
@@ -17,8 +15,6 @@ export function SourceStatus(props: {
   mode: TravelMode;
   onMode: (m: TravelMode) => void;
 }) {
-  const [baseMap, setBaseMapState] = useState<BaseMap>(getBaseMap);
-  useEffect(() => onBaseMapChange(setBaseMapState), []);
   if (!props.open) return null;
   const connectors = props.status?.connectors ?? CONNECTORS;
   return (
@@ -39,19 +35,6 @@ export function SourceStatus(props: {
               </button>
             ))}
           </div>
-        </section>
-
-        <section className="mt-4 space-y-2">
-          <h3 className="text-sm font-extrabold">{tr('Fond de carte par défaut')}</h3>
-          <div className="grid grid-cols-2 gap-1 rounded-xl bg-bg p-1">
-            {(['satellite', 'plan'] as BaseMap[]).map((b) => (
-              <button key={b} type="button" aria-pressed={baseMap === b} onClick={() => setBaseMap(b)}
-                className={`rounded-lg py-2 text-sm ${baseMap === b ? 'bg-white font-extrabold text-brand-700 shadow-sm' : 'font-semibold text-muted'}`}>
-                {tr(b === 'satellite' ? 'Satellite' : 'Plan')}
-              </button>
-            ))}
-          </div>
-          <p className="text-xs text-muted">{tr('Le bouton de la carte permet aussi de changer de vue ; le choix est mémorisé sur cet appareil.')}</p>
         </section>
 
         <section className="mt-5 space-y-2 text-sm">
@@ -107,8 +90,8 @@ export function SourceStatus(props: {
 
         <section className="mt-5 space-y-2 text-sm">
           <h3 className="font-extrabold">{tr('Confidentialité')}</h3>
-          <p>{tr('Votre position reste dans votre navigateur. Elle n’est transmise qu’aux services nécessaires : Esri (vue satellite) ou OpenStreetMap France (vue plan), OSRM (itinéraire, seulement à la demande) et Nominatim (seulement si vous cherchez une adresse). Elle n’est jamais enregistrée.')}</p>
-          <p className="text-xs text-muted">Vue satellite © Esri, Maxar, Earthstar Geographics · vue plan OpenStreetMap France · données © contributeurs OpenStreetMap · Itinéraires OSRM (FOSSGIS / Project OSRM) · Géocodage Nominatim.</p>
+          <p>{tr('Votre position reste dans votre navigateur. Elle n’est transmise qu’aux services nécessaires : Esri (fond de carte satellite), OSRM (itinéraire, seulement à la demande) et Nominatim (seulement si vous cherchez une adresse). Elle n’est jamais enregistrée.')}</p>
+          <p className="text-xs text-muted">Fond satellite © Esri, Maxar, Earthstar Geographics · données © contributeurs OpenStreetMap · Itinéraires OSRM (FOSSGIS / Project OSRM) · Géocodage Nominatim.</p>
         </section>
 
         <section className="mt-5 space-y-1 border-t border-line pt-4 text-sm">

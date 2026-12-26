@@ -10,8 +10,7 @@ import { STATUS_LABEL } from '../shared/status.ts';
 import { rankColor } from '../utils/colors.ts';
 import type { RouteResult } from '../services/routing.ts';
 import type { Origin } from './SearchPanel.tsx';
-import { CloseIcon, ExpandIcon, GpsIcon, MapIcon, RouteIcon } from './icons.tsx';
-import { getBaseMap, onBaseMapChange, setBaseMap, type BaseMap } from '../utils/baseMap.ts';
+import { CloseIcon, ExpandIcon, GpsIcon, RouteIcon } from './icons.tsx';
 
 /** Élément affichable sur la carte : une pharmacie ou un établissement de santé. */
 export interface MapItem {
@@ -89,17 +88,6 @@ export function PharmacyMap(props: {
   const [full, setFull] = useState(false);
   const [hint, setHint] = useState(false);
   const fullRef = useRef(false);
-  // Fond de carte : vue satellite par défaut, vue plan au choix (mémorisée sur l'appareil)
-  const [base, setBase] = useState<BaseMap>(getBaseMap);
-  useEffect(() => onBaseMapChange(setBase), []);
-  const baseLayers = useRef<{ satellite: L.LayerGroup; plan: L.TileLayer } | null>(null);
-  useEffect(() => {
-    const m = map.current, l = baseLayers.current;
-    if (!m || !l) return;
-    const [on, off] = base === 'plan' ? [l.plan, l.satellite] : [l.satellite, l.plan];
-    if (m.hasLayer(off)) m.removeLayer(off);
-    if (!m.hasLayer(on)) on.addTo(m);
-  }, [base]);
   fullRef.current = full;
   const markerKey = props.pharmacies.map((p) => `${p.id}:${p.rank}:${p.verificationStatus}:${p.latitude},${p.longitude}`).join('|');
 
@@ -115,13 +103,11 @@ export function PharmacyMap(props: {
     const m = L.map(el.current, { zoomControl: false, attributionControl: true, dragging: !touch, tapHold: false, zoomSnap: 0.5, zoomAnimation: !narrow, markerZoomAnimation: !narrow, fadeAnimation: !narrow })
       .setView([CONFIG.defaultCenter.lat, CONFIG.defaultCenter.lng], 12);
     const tileOpts = { maxZoom: 19, keepBuffer: 2, updateWhenZooming: false };
-    const plan = L.tileLayer(CONFIG.tileUrl, { ...tileOpts, subdomains: 'abc', attribution: CONFIG.tileAttribution });
-    const satellite = L.layerGroup([
+    // Fond satellite unique : imagerie + routes et noms de lieux
+    L.layerGroup([
       L.tileLayer(CONFIG.satelliteUrl, { ...tileOpts, maxNativeZoom: 18, attribution: CONFIG.satelliteAttribution }),
       ...CONFIG.satelliteLabelUrls.map((u) => L.tileLayer(u, { ...tileOpts, maxNativeZoom: 18 })),
-    ]);
-    baseLayers.current = { satellite, plan };
-    (getBaseMap() === 'plan' ? plan : satellite).addTo(m);
+    ]).addTo(m);
     const node = el.current;
     let hintTimer: ReturnType<typeof setTimeout> | undefined;
     let hintsShown = 0; // l'aide « deux doigts » n'apparaît que quelques fois
@@ -295,10 +281,6 @@ export function PharmacyMap(props: {
           className={`rounded-xl p-2.5 shadow-md disabled:opacity-50 ${props.routesShown ? 'bg-brand-700 text-white' : 'bg-white text-brand-700'}`}
           title={tr(props.routesShown ? 'Masquer les itinéraires' : 'Afficher les itinéraires')} aria-label={tr(props.routesShown ? 'Masquer les itinéraires' : 'Afficher les itinéraires')}>
           <RouteIcon size={20} />
-        </button>
-        <button type="button" onClick={() => setBaseMap(base === 'satellite' ? 'plan' : 'satellite')} className="rounded-xl bg-white p-2.5 text-brand-700 shadow-md"
-          title={tr(base === 'satellite' ? 'Afficher le plan' : 'Afficher la vue satellite')} aria-label={tr(base === 'satellite' ? 'Afficher le plan' : 'Afficher la vue satellite')}>
-          <MapIcon size={20} />
         </button>
         <button type="button" onClick={recenter} className="rounded-xl bg-white p-2.5 text-brand-700 shadow-md" title={tr('Revenir à la position de départ')} aria-label={tr('Revenir à la position de départ')}>
           <GpsIcon size={20} />

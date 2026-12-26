@@ -289,16 +289,8 @@ await section('Fond de carte', async () => {
   await page.getByRole('tab', { name: 'Carte' }).click();
   await page.locator('.leaflet-container').waitFor({ timeout: 20000 });
   const sat = await page.locator('img.leaflet-tile[src*="World_Imagery"]').count();
-  check(sat > 0 && (await page.getByRole('button', { name: 'Afficher le plan' }).count()) === 1, `fond par défaut : satellite (${sat} tuiles)`);
+  check(sat > 0 && (await page.locator('img.leaflet-tile[src*="openstreetmap"]').count()) === 0, `fond de carte : satellite uniquement (${sat} tuiles)`);
   await page.screenshot({ path: `${OUT}/17-satellite.png` });
-  await page.getByRole('button', { name: 'Afficher le plan' }).click();
-  await wait(1500);
-  check((await page.locator('img.leaflet-tile[src*="openstreetmap.fr"]').count()) > 0, 'bouton de la carte : passage à la vue plan');
-  await page.getByRole('button', { name: 'Sources et réglages' }).first().click();
-  const planBtn = page.getByRole('button', { name: 'Plan', exact: true });
-  check((await planBtn.getAttribute('aria-pressed')) === 'true', 'réglages : choix « Plan » mémorisé');
-  await page.getByRole('button', { name: 'Satellite', exact: true }).click();
-  check((await page.getByRole('button', { name: 'Satellite', exact: true }).getAttribute('aria-pressed')) === 'true', 'réglages : retour au satellite');
   await ctx.close();
 });
 
