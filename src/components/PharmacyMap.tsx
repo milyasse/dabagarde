@@ -102,7 +102,7 @@ export function PharmacyMap(props: {
     const narrow = !window.matchMedia('(min-width: 1024px)').matches;
     const m = L.map(el.current, { zoomControl: false, attributionControl: true, dragging: !touch, tapHold: false, zoomSnap: 0.5, zoomAnimation: !narrow, markerZoomAnimation: !narrow, fadeAnimation: !narrow })
       .setView([CONFIG.defaultCenter.lat, CONFIG.defaultCenter.lng], 12);
-    L.tileLayer(CONFIG.tileUrl, { maxZoom: 19, subdomains: 'abcd', detectRetina: false, attribution: CONFIG.tileAttribution, keepBuffer: 2, updateWhenZooming: false }).addTo(m);
+    L.tileLayer(CONFIG.tileUrl, { maxZoom: 19, subdomains: 'abc', attribution: CONFIG.tileAttribution, keepBuffer: 2, updateWhenZooming: false }).addTo(m);
     const node = el.current;
     let hintTimer: ReturnType<typeof setTimeout> | undefined;
     let hintsShown = 0; // l'aide « deux doigts » n'apparaît que quelques fois

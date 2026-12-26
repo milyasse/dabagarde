@@ -44,7 +44,7 @@ export function SiteFooter() {
       </div>
       <div className="border-t border-line">
         <p className="mx-auto max-w-7xl px-4 pb-24 pt-4 text-xs text-muted lg:px-6">
-          {tr('Données cartographiques et base géographique © les contributeurs d’OpenStreetMap (ODbL). Fond de carte : CARTO. Itinéraires : OSRM.')} ·{' '}
+          {tr('Données cartographiques et base géographique © les contributeurs d’OpenStreetMap (ODbL). Fond de carte : OpenStreetMap France. Itinéraires : OSRM.')} ·{' '}
           <a href={BRAND.repoUrl} className="underline" target="_blank" rel="noopener noreferrer">{tr('Code source')}</a> · v{APP_VERSION} ({BUILD_SHA})
         </p>
       </div>
