@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generatedAt": "2026-12-27T13:01:29.525Z",
+ "generatedAt": "2026-12-27T14:46:27.164Z",
  "records": [
   {
    "id": "ain-aouda-15-novembre",
@@ -220,7 +220,7 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-manal-basri-s258031.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-ben-guerir.html",
      "sourcePublishedAt": "2026-12-27",
-     "lastCheckedAt": "2026-12-27T13:01:29.525Z",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
      "historyMatch": {
       "start": "2026-12-27",
       "end": "2026-12-28",
@@ -272,6 +272,117 @@
    "notes": [
     "Garde publiée dans le planning hebdomadaire de la source."
    ]
+  },
+  {
+   "id": "nador-bouyzarzar",
+   "name": "Pharmacie Bouyzarzar",
+   "address": "commune Ihaddaden",
+   "city": "nador",
+   "district": null,
+   "latitude": 35.163787,
+   "longitude": -2.920697,
+   "coordinatesSource": "source",
+   "phone": "+212536601192",
+   "dutyDate": "2026-12-27",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-bouyzarzar-s236042.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-nador.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "nador-ismailia",
+   "name": "Pharmacie Ismailia",
+   "address": "92, av. Abdelkhalek Torres",
+   "city": "nador",
+   "district": null,
+   "latitude": 35.16741666667,
+   "longitude": -2.9286,
+   "coordinatesSource": "source",
+   "phone": "+212536332408",
+   "dutyDate": "2026-12-27",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-ismailia-s235960.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-nador.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "nador-monde",
+   "name": "Pharmacie Le Monde",
+   "address": "rue 10 n°67 , ouled Mimoun",
+   "city": "nador",
+   "district": null,
+   "latitude": 35.17111666667,
+   "longitude": -2.93515,
+   "coordinatesSource": "source",
+   "phone": "+212536334384",
+   "dutyDate": "2026-12-27",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-le-monde-s235962.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-nador.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "rabat-abi-hourayra",
@@ -1091,6 +1202,820 @@
    "notes": [
     "Garde publiée dans le planning hebdomadaire de la source."
    ]
+  },
+  {
+   "id": "selouane-boukraa",
+   "name": "Pharmacie Boukraa",
+   "address": "lot Al Omrane , 4°tranche",
+   "city": "selouane",
+   "district": null,
+   "latitude": 35.069139,
+   "longitude": -2.918728,
+   "coordinatesSource": "source",
+   "phone": "+212536358344",
+   "dutyDate": "2026-12-27",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-boukraa-s238011.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-selouane.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "selouane-klabili",
+   "name": "Pharmacie Klabili",
+   "address": "hay Taourirt Bousetta",
+   "city": "selouane",
+   "district": null,
+   "latitude": 33.09392,
+   "longitude": -2.941633,
+   "coordinatesSource": "source",
+   "phone": "+212661248869",
+   "dutyDate": "2026-12-27",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-klabili-s251591.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-selouane.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-kawacim",
+   "name": "Pharmacie Al Kawacim",
+   "address": "route rahrah, complexe kawasim bloc 2, mesnana, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.76422,
+   "longitude": -5.856199,
+   "coordinatesSource": "source",
+   "phone": "+212539381132",
+   "dutyDate": "2026-12-27",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-al-kawacim-s238540.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-rahma",
+   "name": "Pharmacie Al Rahma",
+   "address": "140 b, route de tétouan, mghogha sghira, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7525655,
+   "longitude": -5.7844262,
+   "coordinatesSource": "source",
+   "phone": "+212539958939",
+   "dutyDate": "2026-12-27",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-al-rahma-s240991.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-aswak-assalam",
+   "name": "Pharmacie Aswak Assalam",
+   "address": "centre commercial aswak assalam, rondpoint ziaten, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7381732,
+   "longitude": -5.8736108,
+   "coordinatesSource": "source",
+   "phone": "+212539393546",
+   "dutyDate": "2026-12-27",
+   "dutyType": "night",
+   "dutyLabel": "Garde de nuit",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-aswak-assalam-s75586.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Nuit"
+     },
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-bekouri",
+   "name": "Pharmacie Bekouri",
+   "address": "lot. mers 2, houmat kouades, bir chifa 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7396728,
+   "longitude": -5.8217183,
+   "coordinatesSource": "source",
+   "phone": null,
+   "dutyDate": "2026-12-27",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-bekouri-s238369.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-bennani-tarik-achakar",
+   "name": "Pharmacie Bennani Tarik Achakar",
+   "address": "route achakar, 90040 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7403694,
+   "longitude": -5.8778814,
+   "coordinatesSource": "source",
+   "phone": "+212539939213",
+   "dutyDate": "2026-12-27",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-bennani-tarik-achakar-s243434.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-boutour",
+   "name": "Pharmacie Boutour",
+   "address": "complexe al botour , tanja balia, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7633611,
+   "longitude": -5.7701023,
+   "coordinatesSource": "source",
+   "phone": "+212622029932",
+   "dutyDate": "2026-12-27",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-boutour-s243344.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-camelia",
+   "name": "Pharmacie Camelia",
+   "address": "8, moulay rachid, val fleuri, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7730863,
+   "longitude": -5.8296714,
+   "coordinatesSource": "source",
+   "phone": "+212539373137",
+   "dutyDate": "2026-12-27",
+   "dutyType": "night",
+   "dutyLabel": "Garde de nuit",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-camelia-s165318.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Nuit"
+     },
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-grand-stade",
+   "name": "Pharmacie Du Grand Stade",
+   "address": "avenue des far, (roca), 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7381812,
+   "longitude": -5.8478982,
+   "coordinatesSource": "source",
+   "phone": "+212539385750",
+   "dutyDate": "2026-12-27",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-du-grand-stade-s238564.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-yousr",
+   "name": "Pharmacie El Yousr",
+   "address": "32, avenue mohamed v, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7787435,
+   "longitude": -5.8082247,
+   "coordinatesSource": "source",
+   "phone": "+212539322317",
+   "dutyDate": "2026-12-27",
+   "dutyType": "night",
+   "dutyLabel": "Garde de nuit",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-el-yousr-s243364.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Nuit"
+     },
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-ibn-rochd",
+   "name": "Pharmacie Ibn Rochd",
+   "address": "134 bis, rue d'anglettere, ain ktiouat, 90010 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.778283,
+   "longitude": -5.8190571,
+   "coordinatesSource": "source",
+   "phone": "+212539931855",
+   "dutyDate": "2026-12-27",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-ibn-rochd-s237180.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-jirari",
+   "name": "Pharmacie Jirari",
+   "address": "77, avenue principale jirari iii, béni makada, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7494613,
+   "longitude": -5.8086086,
+   "coordinatesSource": "source",
+   "phone": "+212539954423",
+   "dutyDate": "2026-12-27",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-jirari-s165259.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-khalifa",
+   "name": "Pharmacie Khalifa",
+   "address": "al aouama, nouvelle route de la gare, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.720409,
+   "longitude": -5.812232,
+   "coordinatesSource": "source",
+   "phone": null,
+   "dutyDate": "2026-12-27",
+   "dutyType": "night",
+   "dutyLabel": "Garde de nuit",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-khalifa-s250670.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Nuit"
+     },
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-khalil",
+   "name": "Pharmacie Khalil",
+   "address": "avenue des far, résidence zemmouri, bloc a2, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7498934,
+   "longitude": -5.8339759,
+   "coordinatesSource": "source",
+   "phone": "+212539314012",
+   "dutyDate": "2026-12-27",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-khalil-s165234.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-makarim",
+   "name": "Pharmacie Makarim",
+   "address": "265, route sidi driss, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7419957,
+   "longitude": -5.8310204,
+   "coordinatesSource": "source",
+   "phone": "+212539315118",
+   "dutyDate": "2026-12-27",
+   "dutyType": "night",
+   "dutyLabel": "Garde de nuit",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-makarim-s23600.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Nuit"
+     },
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-marbella",
+   "name": "Pharmacie Marbella",
+   "address": "route de tétouan, centre commerciale marjane ii, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.752243,
+   "longitude": -5.7569721,
+   "coordinatesSource": "source",
+   "phone": "+212539957316",
+   "dutyDate": "2026-12-27",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-marbella-s238205.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-mesnana",
+   "name": "Pharmacie Mesnana",
+   "address": "quartier mesnana, en face 11éme arrondissement, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7548092,
+   "longitude": -5.8547603,
+   "coordinatesSource": "source",
+   "phone": "+212539313430",
+   "dutyDate": "2026-12-27",
+   "dutyType": "night",
+   "dutyLabel": "Garde de nuit",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-mesnana-s237127.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Nuit"
+     },
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-passadena",
+   "name": "Pharmacie Passadena",
+   "address": "route de tétouan,résidence passadena, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7661592,
+   "longitude": -5.7994013,
+   "coordinatesSource": "source",
+   "phone": "+212539362525",
+   "dutyDate": "2026-12-27",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-passadena-s165216.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-saada",
+   "name": "Pharmacie Saada",
+   "address": "3, place des arènes, souk charf, 90070 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.763192,
+   "longitude": -5.7959069,
+   "coordinatesSource": "source",
+   "phone": "+212539363600",
+   "dutyDate": "2026-12-27",
+   "dutyType": "night",
+   "dutyLabel": "Garde de nuit",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-saada-s165276.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Nuit"
+     },
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-socco-alto",
+   "name": "Pharmacie Socco Alto",
+   "address": "route de rmilat, centre commercial socco alto, 90040 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7806051,
+   "longitude": -5.8402982,
+   "coordinatesSource": "source",
+   "phone": "+212539947708",
+   "dutyDate": "2026-12-27",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-socco-alto-s243455.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-zaoudia",
+   "name": "Pharmacie Zaoudia",
+   "address": "42, rue chouhada, zaoudia béni makada sud, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7556415,
+   "longitude": -5.8168092,
+   "coordinatesSource": "source",
+   "phone": "+212539351239",
+   "dutyDate": "2026-12-27",
+   "dutyType": "night",
+   "dutyLabel": "Garde de nuit",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-27",
+   "dutyEndDate": "2026-12-28",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-zaoudia-s165261.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-27",
+     "lastCheckedAt": "2026-12-27T14:46:27.164Z",
+     "historyMatch": {
+      "start": "2026-12-27",
+      "end": "2026-12-28",
+      "label": "Garde Nuit"
+     },
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "temara-15-novembre",
