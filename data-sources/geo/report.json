@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-12-21T10:30:04.886Z",
+  "generatedAt": "2026-12-28T11:17:21.906Z",
   "source": "Geofabrik morocco-latest.osm.pbf",
   "anomalies": [],
-  "featuresRead": 12109,
+  "featuresRead": 12120,
   "ok": true,
   "regions": 12,
   "provinces": 75,
-  "localities": 6680,
+  "localities": 6693,
   "byKind": {
     "city": 58,
     "town": 276,
-    "village": 5201,
-    "district": 1145
+    "village": 5215,
+    "district": 1144
   },
   "perRegion": {
     "MA-01": {
@@ -20,15 +20,15 @@
     },
     "MA-02": {
       "provinces": 8,
-      "localites": 453
+      "localites": 461
     },
     "MA-03": {
       "provinces": 9,
-      "localites": 388
+      "localites": 394
     },
     "MA-04": {
       "provinces": 7,
-      "localites": 228
+      "localites": 227
     },
     "MA-05": {
       "provinces": 5,
