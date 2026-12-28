@@ -1,8 +1,7 @@
 {
- "generatedAt": "2026-12-27T23:43:40.635Z",
- "todayMorocco": "2026-12-27",
+ "generatedAt": "2026-12-28T06:04:36.731Z",
+ "todayMorocco": "2026-12-28",
  "dates": [
-  "2026-10-28",
   "2026-10-29",
   "2026-10-30",
   "2026-10-31",
@@ -51,19 +50,114 @@
   "2026-12-31",
   "2027-01-01",
   "2027-01-02",
-  "2027-01-03"
+  "2027-01-03",
+  "2027-01-04",
+  "2027-01-05",
+  "2027-01-06",
+  "2027-01-07",
+  "2027-01-08",
+  "2027-01-09",
+  "2027-01-10"
  ],
  "runs": [
+  {
+   "sourceId": "annuaire-gratuit",
+   "sourceName": "annuaire-gratuit.ma",
+   "city": "kenitra",
+   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-kenitra.html",
+   "ok": true,
+   "pageDate": "2026-12-28",
+   "count": 5,
+   "error": null,
+   "checkedAt": "2026-12-28T06:04:36.731Z"
+  },
+  {
+   "sourceId": "annuaire-gratuit",
+   "sourceName": "annuaire-gratuit.ma",
+   "city": "casablanca",
+   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+   "ok": true,
+   "pageDate": "2026-12-28",
+   "count": 39,
+   "error": null,
+   "checkedAt": "2026-12-28T06:04:36.731Z"
+  },
+  {
+   "sourceId": "annuaire-gratuit",
+   "sourceName": "annuaire-gratuit.ma",
+   "city": "mohammedia",
+   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-mohammedia.html",
+   "ok": true,
+   "pageDate": "2026-12-28",
+   "count": 0,
+   "error": null,
+   "checkedAt": "2026-12-28T06:04:36.731Z"
+  },
+  {
+   "sourceId": "annuaire-gratuit",
+   "sourceName": "annuaire-gratuit.ma",
+   "city": "berrechid",
+   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-berrechid.html",
+   "ok": true,
+   "pageDate": "2026-12-28",
+   "count": 3,
+   "error": null,
+   "checkedAt": "2026-12-28T06:04:36.731Z"
+  },
+  {
+   "sourceId": "annuaire-gratuit",
+   "sourceName": "annuaire-gratuit.ma",
+   "city": "settat",
+   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-settat.html",
+   "ok": true,
+   "pageDate": "2026-12-28",
+   "count": 3,
+   "error": null,
+   "checkedAt": "2026-12-28T06:04:36.731Z"
+  },
+  {
+   "sourceId": "annuaire-gratuit",
+   "sourceName": "annuaire-gratuit.ma",
+   "city": "el-jadida",
+   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-el-jadida.html",
+   "ok": true,
+   "pageDate": "2026-12-28",
+   "count": 13,
+   "error": null,
+   "checkedAt": "2026-12-28T06:04:36.731Z"
+  },
+  {
+   "sourceId": "annuaire-gratuit",
+   "sourceName": "annuaire-gratuit.ma",
+   "city": "khouribga",
+   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-khouribga.html",
+   "ok": true,
+   "pageDate": "2026-12-28",
+   "count": 6,
+   "error": null,
+   "checkedAt": "2026-12-28T06:04:36.731Z"
+  },
+  {
+   "sourceId": "annuaire-gratuit",
+   "sourceName": "annuaire-gratuit.ma",
+   "city": "marrakech",
+   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-marrakech.html",
+   "ok": true,
+   "pageDate": "2026-12-28",
+   "count": 41,
+   "error": null,
+   "checkedAt": "2026-12-28T06:04:36.731Z"
+  },
   {
    "sourceId": "annuaire-gratuit",
    "sourceName": "annuaire-gratuit.ma",
    "city": "ben-guerir",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-ben-guerir.html",
    "ok": true,
-   "pageDate": "2026-12-27",
-   "count": 3,
+   "pageDate": "2026-12-28",
+   "count": 4,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -71,10 +165,10 @@
    "city": "safi",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-safi.html",
    "ok": true,
-   "pageDate": "2026-12-27",
+   "pageDate": "2026-12-28",
    "count": 6,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -82,10 +176,10 @@
    "city": "agadir",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-agadir.html",
    "ok": true,
-   "pageDate": "2026-12-27",
+   "pageDate": "2026-12-28",
    "count": 10,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -93,10 +187,10 @@
    "city": "inezgane",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-inezgane.html",
    "ok": true,
-   "pageDate": "2026-12-27",
+   "pageDate": "2026-12-28",
    "count": 4,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -104,10 +198,10 @@
    "city": "ait-melloul",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-ait-melloul.html",
    "ok": true,
-   "pageDate": "2026-12-27",
+   "pageDate": "2026-12-28",
    "count": 5,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -115,10 +209,10 @@
    "city": "dcheira",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-dcheira.html",
    "ok": true,
-   "pageDate": "2026-12-27",
+   "pageDate": "2026-12-28",
    "count": 1,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -126,10 +220,10 @@
    "city": "tikiouine",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-tikiouine.html",
    "ok": true,
-   "pageDate": "2026-12-27",
+   "pageDate": "2026-12-28",
    "count": 1,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -137,10 +231,10 @@
    "city": "fes",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-fes.html",
    "ok": true,
-   "pageDate": "2026-12-27",
+   "pageDate": "2026-12-28",
    "count": 12,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -148,10 +242,10 @@
    "city": "sefrou",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-sefrou.html",
    "ok": true,
-   "pageDate": "2026-12-27",
+   "pageDate": "2026-12-28",
    "count": 5,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -159,10 +253,10 @@
    "city": "meknes",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-meknes.html",
    "ok": true,
-   "pageDate": "2026-12-27",
+   "pageDate": "2026-12-28",
    "count": 0,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -170,10 +264,10 @@
    "city": "tanger",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
    "ok": true,
-   "pageDate": "2026-12-27",
+   "pageDate": "2026-12-28",
    "count": 20,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -181,10 +275,10 @@
    "city": "tetouan",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-tetouan.html",
    "ok": true,
-   "pageDate": "2026-12-27",
+   "pageDate": "2026-12-28",
    "count": 10,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -192,10 +286,10 @@
    "city": "oujda",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-oujda.html",
    "ok": true,
-   "pageDate": "2026-12-27",
+   "pageDate": "2026-12-28",
    "count": 5,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -203,10 +297,10 @@
    "city": "nador",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-nador.html",
    "ok": true,
-   "pageDate": "2026-12-27",
-   "count": 9,
+   "pageDate": "2026-12-28",
+   "count": 5,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
@@ -214,131 +308,43 @@
    "city": "selouane",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-selouane.html",
    "ok": true,
-   "pageDate": "2026-12-27",
-   "count": 3,
+   "pageDate": "2026-12-28",
+   "count": 2,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
    "sourceName": "annuaire-gratuit.ma",
    "city": "rabat",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Page inaccessible : HTTP 404",
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "ok": true,
+   "pageDate": "2026-12-28",
+   "count": 10,
+   "error": null,
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
    "sourceName": "annuaire-gratuit.ma",
    "city": "sale",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Page inaccessible : HTTP 404",
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "ok": true,
+   "pageDate": "2026-12-28",
+   "count": 11,
+   "error": null,
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "annuaire-gratuit",
    "sourceName": "annuaire-gratuit.ma",
    "city": "temara",
    "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Page inaccessible : HTTP 404",
-   "checkedAt": "2026-12-27T23:43:40.635Z"
-  },
-  {
-   "sourceId": "annuaire-gratuit",
-   "sourceName": "annuaire-gratuit.ma",
-   "city": "kenitra",
-   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-kenitra.html",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Page inaccessible : HTTP 404",
-   "checkedAt": "2026-12-27T23:43:40.635Z"
-  },
-  {
-   "sourceId": "annuaire-gratuit",
-   "sourceName": "annuaire-gratuit.ma",
-   "city": "casablanca",
-   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Page inaccessible : HTTP 404",
-   "checkedAt": "2026-12-27T23:43:40.635Z"
-  },
-  {
-   "sourceId": "annuaire-gratuit",
-   "sourceName": "annuaire-gratuit.ma",
-   "city": "mohammedia",
-   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-mohammedia.html",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Page inaccessible : HTTP 404",
-   "checkedAt": "2026-12-27T23:43:40.635Z"
-  },
-  {
-   "sourceId": "annuaire-gratuit",
-   "sourceName": "annuaire-gratuit.ma",
-   "city": "berrechid",
-   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-berrechid.html",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Page inaccessible : HTTP 404",
-   "checkedAt": "2026-12-27T23:43:40.635Z"
-  },
-  {
-   "sourceId": "annuaire-gratuit",
-   "sourceName": "annuaire-gratuit.ma",
-   "city": "settat",
-   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-settat.html",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Page inaccessible : HTTP 404",
-   "checkedAt": "2026-12-27T23:43:40.635Z"
-  },
-  {
-   "sourceId": "annuaire-gratuit",
-   "sourceName": "annuaire-gratuit.ma",
-   "city": "el-jadida",
-   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-el-jadida.html",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Page inaccessible : HTTP 404",
-   "checkedAt": "2026-12-27T23:43:40.635Z"
-  },
-  {
-   "sourceId": "annuaire-gratuit",
-   "sourceName": "annuaire-gratuit.ma",
-   "city": "khouribga",
-   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-khouribga.html",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Page inaccessible : HTTP 404",
-   "checkedAt": "2026-12-27T23:43:40.635Z"
-  },
-  {
-   "sourceId": "annuaire-gratuit",
-   "sourceName": "annuaire-gratuit.ma",
-   "city": "marrakech",
-   "url": "https://www.annuaire-gratuit.ma/pharmacie-garde-marrakech.html",
-   "ok": false,
-   "pageDate": null,
-   "count": 0,
-   "error": "Page inaccessible : HTTP 404",
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "ok": true,
+   "pageDate": "2026-12-28",
+   "count": 5,
+   "error": null,
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -347,20 +353,20 @@
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html",
    "ok": true,
    "pageDate": "2026-12-21",
-   "count": 10,
+   "count": 6,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "rabat",
-   "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2026-12-28",
+   "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/rabat.html?date=2027-01-04",
    "ok": true,
-   "pageDate": "2026-12-28",
-   "count": 56,
+   "pageDate": "2027-01-04",
+   "count": 58,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -369,20 +375,20 @@
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html",
    "ok": true,
    "pageDate": "2026-12-21",
-   "count": 11,
+   "count": 10,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "sale",
-   "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2026-12-28",
+   "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/sale.html?date=2027-01-04",
    "ok": true,
-   "pageDate": "2026-12-28",
-   "count": 58,
+   "pageDate": "2027-01-04",
+   "count": 62,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -391,20 +397,20 @@
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html",
    "ok": true,
    "pageDate": "2026-12-21",
-   "count": 4,
+   "count": 2,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "temara",
-   "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html?date=2026-12-28",
+   "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/temara.html?date=2027-01-04",
    "ok": true,
-   "pageDate": "2026-12-28",
-   "count": 37,
+   "pageDate": "2027-01-04",
+   "count": 28,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -413,20 +419,20 @@
    "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda.html",
    "ok": true,
    "pageDate": "2026-12-21",
-   "count": 4,
+   "count": 2,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "ain-aouda",
-   "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda.html?date=2026-12-28",
+   "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/ain-aouda.html?date=2027-01-04",
    "ok": true,
-   "pageDate": "2026-12-28",
-   "count": 37,
+   "pageDate": "2027-01-04",
+   "count": 28,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -437,18 +443,18 @@
    "pageDate": "2026-12-21",
    "count": 1,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "kenitra",
-   "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/kenitra-mehdia.html?date=2026-12-28",
+   "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/kenitra-mehdia.html?date=2027-01-04",
    "ok": true,
-   "pageDate": "2026-12-28",
-   "count": 3,
+   "pageDate": "2027-01-04",
+   "count": 5,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "guidepharmacies",
@@ -459,18 +465,18 @@
    "pageDate": "2026-11-23",
    "count": 0,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   },
   {
    "sourceId": "guidepharmacies",
    "sourceName": "guidepharmacies.ma",
    "city": "casablanca",
-   "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/casablanca.html?date=2026-12-28",
+   "url": "https://www.guidepharmacies.ma/pharmacies-de-garde/casablanca.html?date=2027-01-04",
    "ok": true,
-   "pageDate": "2026-12-28",
+   "pageDate": "2027-01-04",
    "count": 0,
    "error": null,
-   "checkedAt": "2026-12-27T23:43:40.635Z"
+   "checkedAt": "2026-12-28T06:04:36.731Z"
   }
  ],
  "connectors": [
