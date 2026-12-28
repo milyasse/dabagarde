@@ -91522,6 +91522,16 @@
    "longitude": -5.3977163,
    "history": [
     {
+     "start": "2026-12-28",
+     "end": "2027-01-03",
+     "label": "Garde Nuit"
+    },
+    {
+     "start": "2026-12-07",
+     "end": "2026-12-13",
+     "label": "Garde Jour"
+    },
+    {
      "start": "2026-11-09",
      "end": "2026-11-15",
      "label": "Garde Nuit"
@@ -91559,21 +91569,11 @@
     {
      "start": "2025-08-04",
      "end": "2025-08-10",
-     "label": "Garde Jour"
-    },
-    {
-     "start": "2025-06-30",
-     "end": "2025-07-06",
-     "label": "Garde Nuit"
-    },
-    {
-     "start": "2025-06-02",
-     "end": "2025-06-08",
-     "label": "Garde Jour FAQ Questions fréquentes sur Pharm"
+     "label": "Garde Jour Avis sur Pharmacie Khandak Zerbouh"
     }
    ]
   },
-  "fetchedAt": "2026-11-16T09:34:53.513Z"
+  "fetchedAt": "2026-12-28T18:08:38.252Z"
  },
  "s236439": {
   "detail": {
@@ -130495,5 +130495,62 @@
    ]
   },
   "fetchedAt": "2026-12-28T16:31:03.976Z"
+ },
+ "s244654": {
+  "detail": {
+   "name": "Pharmacie Dar Mourssia",
+   "address": "Bd Ahmed al bakal",
+   "phone": "+212539968910",
+   "latitude": 35.5856961,
+   "longitude": -5.3715599,
+   "history": [
+    {
+     "start": "2026-12-28",
+     "end": "2027-01-03",
+     "label": "Garde Nuit"
+    },
+    {
+     "start": "2025-12-29",
+     "end": "2026-01-04",
+     "label": "Garde Nuit"
+    },
+    {
+     "start": "2024-05-20",
+     "end": "2024-05-26",
+     "label": "Garde Jour"
+    },
+    {
+     "start": "2024-05-06",
+     "end": "2024-05-12",
+     "label": "Garde Nuit"
+    },
+    {
+     "start": "2023-11-20",
+     "end": "2023-11-26",
+     "label": "Garde Jour"
+    },
+    {
+     "start": "2023-09-25",
+     "end": "2023-10-01",
+     "label": "Garde Jour"
+    },
+    {
+     "start": "2023-07-10",
+     "end": "2023-07-16",
+     "label": "Garde Jour"
+    },
+    {
+     "start": "2023-03-13",
+     "end": "2023-03-19",
+     "label": "Garde Jour"
+    },
+    {
+     "start": "2021-05-03",
+     "end": "2021-05-09",
+     "label": "Garde Jour et Nuit Avis sur Pharmacie Dar Mou"
+    }
+   ]
+  },
+  "fetchedAt": "2026-12-28T18:08:35.273Z"
  }
 }
