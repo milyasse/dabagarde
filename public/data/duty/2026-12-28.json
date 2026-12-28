@@ -1,6 +1,6 @@
 {
  "date": "2026-12-28",
- "generatedAt": "2026-12-28T06:04:36.731Z",
+ "generatedAt": "2026-12-28T16:24:54.449Z",
  "records": [
   {
    "id": "ain-aouda-famille",
@@ -131,7 +131,7 @@
    "phone": "+212524317673",
    "dutyDate": "2026-12-28",
    "dutyType": "night",
-   "dutyLabel": null,
+   "dutyLabel": "Garde de nuit",
    "hoursText": null,
    "dutyStartDate": "2026-12-28",
    "dutyEndDate": "2026-12-29",
@@ -142,14 +142,14 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-hay-takadoum-s243334.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-ben-guerir.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-28T06:04:36.731Z",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
      "historyMatch": {
       "start": "2026-12-28",
       "end": "2026-12-29",
       "label": "Garde Nuit"
      },
-     "dutyType": null,
-     "dutyLabel": null
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
     }
    ],
    "verificationStatus": "confirmed",
@@ -190,6 +190,154 @@
    "notes": [
     "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
    ]
+  },
+  {
+   "id": "casablanca-baraka",
+   "name": "Pharmacie Al Baraka",
+   "address": "253, avenue du Cdt Driss Lharti - ex A, hay AlBaraka",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.5455,
+   "longitude": -7.57786,
+   "coordinatesSource": "source",
+   "phone": "+212522704693",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-albaraka-s237301.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-farah-essalam",
+   "name": "Pharmacie Al Farah Essalam",
+   "address": "quartier Lissasfa (route d'El Jadida) q. AlFarah Dar Essalam Gh 42 n°8",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.537317458723,
+   "longitude": -7.6968748098873,
+   "coordinatesSource": "source",
+   "phone": "+212522909447",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-al-farah-essalam-s245840.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-alahd-jadid",
+   "name": "Pharmacie AlAhd El Jadid",
+   "address": "43 bd de la Grande Ceinture (h.Mohammadi)",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.581152522079,
+   "longitude": -7.5638129213946,
+   "coordinatesSource": "source",
+   "phone": "+212522601246",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-alahd-el-jadid-s234968.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-almassira",
+   "name": "Pharmacie AlMassira",
+   "address": "51 rue Rahal Ben Ahmed - ex Dinant",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.59627457177,
+   "longitude": -7.5890798590388,
+   "coordinatesSource": "source",
+   "phone": "+212522248054",
+   "dutyDate": "2026-12-28",
+   "dutyType": "night",
+   "dutyLabel": "Garde de nuit",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-almassira-s234658.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Nuit"
+     },
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "casablanca-alouati",
@@ -297,6 +445,191 @@
    ]
   },
   {
+   "id": "casablanca-benhima",
+   "name": "Pharmacie Benhima",
+   "address": "24 cité Sidi Bernoussi - Casablanca Cplexe Bayti Sakan GH3 Imm. 24",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.624741,
+   "longitude": -7.497811,
+   "coordinatesSource": "source",
+   "phone": "+212522351516",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-benhima-s248054.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-beyrouth",
+   "name": "Pharmacie Beyrouth",
+   "address": "99 X rue de Beyrouth hay Laâyoune",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.572372924327,
+   "longitude": -7.6014734582886,
+   "coordinatesSource": "source",
+   "phone": "+212522855948",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-beyrouth-s235196.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-casa-hills",
+   "name": "Pharmacie Casa Hills",
+   "address": "quartier Ahl Loghlam, projet AlBader Gh 17 imm. 5 n°2",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.611125744182,
+   "longitude": -7.4832129237855,
+   "coordinatesSource": "source",
+   "phone": "+212660945845",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-casa-hills-s236478.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-charif-idrissi",
+   "name": "Pharmacie Charif Idrissi",
+   "address": "quartier Lissasfa (route d'El Jadida) Riad Sofia Gh9 n°201",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.520219436205,
+   "longitude": -7.6782280928157,
+   "coordinatesSource": "source",
+   "phone": "+212522650191",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-charif-idrissi-s235013.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-dadi",
+   "name": "Pharmacie Dadi",
+   "address": "500 bd de Dakhla Jamila 5 cité Djemaâ",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.546509822564,
+   "longitude": -7.5721609272283,
+   "coordinatesSource": "source",
+   "phone": "+212522372828",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-dadi-s234830.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
    "id": "casablanca-etoile",
    "name": "Pharmacie De L'Etoile",
    "address": "hay Omar Ibn Khattab rue 29 n°82",
@@ -330,6 +663,43 @@
    "notes": [
     "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
    ]
+  },
+  {
+   "id": "casablanca-decouverte",
+   "name": "Pharmacie de la Découverte",
+   "address": "7 lotiss. Al Moustakbal rte 1029 Sidi Maârouf",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.52786944444,
+   "longitude": -7.649361111111,
+   "coordinatesSource": "source",
+   "phone": "+212522973223",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-de-la-decouverte-s235277.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "casablanca-poste",
@@ -472,6 +842,43 @@
    ]
   },
   {
+   "id": "casablanca-papillons",
+   "name": "Pharmacie des papillons",
+   "address": "36, rue du Chasseur Jules Gros",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.558020807248,
+   "longitude": -7.64150676243,
+   "coordinatesSource": "source",
+   "phone": "+212522256983",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-des-papillons-s238304.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
    "id": "casablanca-sciences",
    "name": "Pharmacie des Sciences",
    "address": "route d' El jadida c. com. Alaimoune II",
@@ -540,6 +947,154 @@
    "notes": [
     "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
    ]
+  },
+  {
+   "id": "casablanca-centre",
+   "name": "Pharmacie du Centre",
+   "address": "387 bd Mohammed V",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.593508346544,
+   "longitude": -7.6000684247335,
+   "coordinatesSource": "source",
+   "phone": "+212522405259",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-du-centre-s234858.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-elhaddaoui",
+   "name": "Pharmacie ElHaddaoui",
+   "address": "104 lotiss. Dandoune Ouled Haddou Sidi Maârouf",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.514571071794,
+   "longitude": -7.6494022516594,
+   "coordinatesSource": "source",
+   "phone": "+212522335774",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-elhaddaoui-s234759.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-elhouda",
+   "name": "Pharmacie Elhouda",
+   "address": "19 rue Lamartine Quartier mers sultan 1",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.570255547638,
+   "longitude": -7.6096918610968,
+   "coordinatesSource": "source",
+   "phone": "+212522289944",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-elhouda-s234717.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-elmanal",
+   "name": "Pharmacie ElManal",
+   "address": "320, bd Oued Oum Errabia",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.5581,
+   "longitude": -7.68045,
+   "coordinatesSource": "source",
+   "phone": "+212522932829",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-elmanal-s234585.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "casablanca-elmansour",
@@ -682,6 +1237,43 @@
    ]
   },
   {
+   "id": "casablanca-familiale",
+   "name": "Pharmacie Familiale",
+   "address": "hay Moulay Abdallah (Ain Chok) rue 187 n°15",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.540880959069,
+   "longitude": -7.5906037777828,
+   "coordinatesSource": "source",
+   "phone": "+212522218315",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-familiale-s234622.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
    "id": "casablanca-faouz",
    "name": "Pharmacie Faouz",
    "address": "138 bd de Dakhla Jamila 5",
@@ -787,6 +1379,80 @@
    ]
   },
   {
+   "id": "casablanca-h-m-minaret",
+   "name": "Pharmacie H M Minaret",
+   "address": "308 bloc Saada rue 37 n°139",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.5938,
+   "longitude": -7.58429,
+   "coordinatesSource": "source",
+   "phone": "+212522601439",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-h-m-minaret-s253527.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-hay-hakam",
+   "name": "Pharmacie Hay Hakam",
+   "address": "bd Ibn Tachfine rue 21 n°40 Hakam I",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.583359849214,
+   "longitude": -7.5735175368989,
+   "coordinatesSource": "source",
+   "phone": "+212522624648",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-hay-hakam-s234993.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
    "id": "casablanca-hay-makam",
    "name": "Pharmacie hay Makam",
    "address": "quartier Aïn Borja, hay makam n°117.",
@@ -820,6 +1486,117 @@
    "notes": [
     "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
    ]
+  },
+  {
+   "id": "casablanca-hay-zarhoune",
+   "name": "Pharmacie Hay Zarhoune",
+   "address": "hay Sidi Moumen tranche n°2B Sect. 3 n°13 n°5",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.576157755687,
+   "longitude": -7.5146805999482,
+   "coordinatesSource": "source",
+   "phone": "+212522708584",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-hay-zarhoune-s235071.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-hiba",
+   "name": "Pharmacie Hiba",
+   "address": "51 X rue Banafsaj - ex Violettes",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.56749570767,
+   "longitude": -7.6505187298584,
+   "coordinatesSource": "source",
+   "phone": "+212522393431",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-hiba-s237021.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-houar-rifai",
+   "name": "Pharmacie Houar Rifai",
+   "address": "135 bd du Fouarat",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.57678105,
+   "longitude": -7.56760392,
+   "coordinatesSource": "source",
+   "phone": "+212522601724",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-houar-rifai-s253528.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "casablanca-ibn-sina",
@@ -892,6 +1669,43 @@
    ]
   },
   {
+   "id": "casablanca-janquiere",
+   "name": "Pharmacie Janquière",
+   "address": "39 rue Beni Amar",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.587701421631,
+   "longitude": -7.5741242087269,
+   "coordinatesSource": "source",
+   "phone": "+212522616956",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-janquiere-s234981.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
    "id": "casablanca-jobrani",
    "name": "Pharmacie Jobrani",
    "address": "hay Sidi Moumen lotiss. Le Sarazin rue 2 n°28",
@@ -925,6 +1739,43 @@
    "notes": [
     "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
    ]
+  },
+  {
+   "id": "casablanca-kamar",
+   "name": "Pharmacie Kamar",
+   "address": "96 av. Mokhtar B.Ahmed Guernaoui Hay Saada",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.6118,
+   "longitude": -7.495668,
+   "coordinatesSource": "source",
+   "phone": "+212522739493",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-kamar-s238652.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "casablanca-kassadi",
@@ -962,6 +1813,80 @@
    ]
   },
   {
+   "id": "casablanca-perle-bleue",
+   "name": "Pharmacie la Perle Bleue",
+   "address": "68 av de la Plage (Aïn Sebâa) El Gantour",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.611717082242,
+   "longitude": -7.5370457839801,
+   "coordinatesSource": "source",
+   "phone": "+212522673368",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-la-perle-bleue-s238126.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-residence",
+   "name": "Pharmacie la Résidence",
+   "address": "149 bd Lahcen ou Ider ang. bd de la Résistance Quartier mers sultan 1",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.584101069603,
+   "longitude": -7.6087640347272,
+   "coordinatesSource": "source",
+   "phone": "+212522445750",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-la-residence-s234860.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
    "id": "casablanca-villette",
    "name": "Pharmacie la Villette",
    "address": "23 rue Abou Bakr El Wahrani",
@@ -995,6 +1920,43 @@
    "notes": [
     "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
    ]
+  },
+  {
+   "id": "casablanca-laafou",
+   "name": "Pharmacie Laâfou",
+   "address": "derb Laafou rue 34 n°43/45",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.575256148679,
+   "longitude": -7.5930604054239,
+   "coordinatesSource": "source",
+   "phone": "+212522813583",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-laafou-s235177.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "casablanca-laayoune",
@@ -1137,6 +2099,43 @@
    ]
   },
   {
+   "id": "casablanca-lotf-allah",
+   "name": "Pharmacie Lotf Allah",
+   "address": "hay Mohammadi hay Mino rue 3 n°7",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.577800234509,
+   "longitude": -7.569220638057,
+   "coordinatesSource": "source",
+   "phone": "+212522604884",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-lotf-allah-s234977.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
    "id": "casablanca-mahmoud",
    "name": "Pharmacie Mahmoud",
    "address": "34 lotiss. Saâda III Sidi Maârouf",
@@ -1170,6 +2169,43 @@
    "notes": [
     "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
    ]
+  },
+  {
+   "id": "casablanca-meryem",
+   "name": "Pharmacie Meryem",
+   "address": "19 Bis, bd Ibn Sina - ex Avicenne",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.584005208816,
+   "longitude": -7.6505227363696,
+   "coordinatesSource": "source",
+   "phone": "+212522363327",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-meryem-s238302.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "casablanca-moubaraka",
@@ -1207,6 +2243,43 @@
    ]
   },
   {
+   "id": "casablanca-moulay-cherif",
+   "name": "Pharmacie Moulay Cherif",
+   "address": "1, rue Abou Ali Kali",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.593710872881,
+   "longitude": -7.5662076096778,
+   "coordinatesSource": "source",
+   "phone": "+212522620226",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-moulay-cherif-s234985.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
    "id": "casablanca-naima",
    "name": "Pharmacie Naïma",
    "address": "124 bd Sidi Abderrahman derb Elhouria bloc 211 Farah 1",
@@ -1240,6 +2313,80 @@
    "notes": [
     "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
    ]
+  },
+  {
+   "id": "casablanca-onzac",
+   "name": "Pharmacie Onzac",
+   "address": "quartier Aïn Diab 168 lotiss. Sindibad",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.582772173752,
+   "longitude": -7.6851537583077,
+   "coordinatesSource": "source",
+   "phone": "+212522797874",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-onzac-s238506.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-oued-elmakhazine",
+   "name": "Pharmacie Oued ElMakhazine",
+   "address": "Hay Inara I (Aïn Chok) résid. Oued ElMakhazine n°1",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.529697305899,
+   "longitude": -7.5966998694146,
+   "coordinatesSource": "source",
+   "phone": "+212522527017",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-oued-elmakhazine-s234918.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "casablanca-oum-errabii",
@@ -1277,6 +2424,117 @@
    ]
   },
   {
+   "id": "casablanca-panoramique",
+   "name": "Pharmacie Panoramique",
+   "address": "150 boulevard Panoramique",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.55583922482,
+   "longitude": -7.5979993155727,
+   "coordinatesSource": "source",
+   "phone": "+212522211426",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-panoramique-s234601.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-quartier-hopitaux",
+   "name": "Pharmacie Quartier Des Hopitaux",
+   "address": "279 bd Abdelmoumen",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.57,
+   "longitude": -7.62583,
+   "coordinatesSource": "source",
+   "phone": "+212522860654",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-quartier-des-hopitaux-s260010.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour Avis sur Pharmacie Quartier Des Ho"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-riad-oulfa",
+   "name": "Pharmacie Riad El Oulfa",
+   "address": "lot Riad El Oulfa Gh 5 n°241 Farah 1",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.556058033707,
+   "longitude": -7.6972405105835,
+   "coordinatesSource": "source",
+   "phone": "+212522914578",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-riad-el-oulfa-s242335.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
    "id": "casablanca-sassioui-ex-newton",
    "name": "Pharmacie Sassioui Ex Newton",
    "address": "lotiss. Alidaa rue 33 n°35",
@@ -1312,6 +2570,43 @@
    ]
   },
   {
+   "id": "casablanca-slaoui",
+   "name": "Pharmacie Slaoui",
+   "address": "154 bd du Fouarat",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.5754,
+   "longitude": -7.57029,
+   "coordinatesSource": "source",
+   "phone": "+212522626245",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-slaoui-s238504.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
    "id": "casablanca-tam",
    "name": "Pharmacie Tam",
    "address": "302 bd Oued Sebou (hay El Oulfa)",
@@ -1345,6 +2640,43 @@
    "notes": [
     "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
    ]
+  },
+  {
+   "id": "casablanca-tessema",
+   "name": "Pharmacie Tessema",
+   "address": "168 avenue Joulan - ex D Jamila 6 (cité Djemaâ)",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.555491710331,
+   "longitude": -7.5723141008176,
+   "coordinatesSource": "source",
+   "phone": "+212522556969",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-tessema-s238784.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "casablanca-tissir-ii",
@@ -1415,6 +2747,80 @@
    "notes": [
     "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
    ]
+  },
+  {
+   "id": "casablanca-victoria",
+   "name": "Pharmacie Victoria",
+   "address": "21 avenue de Nice ang. rue Ahmed Benbouchta Hassan",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.5983,
+   "longitude": -7.64958,
+   "coordinatesSource": "source",
+   "phone": "+212522391466",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-victoria-s238129.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "casablanca-vidal",
+   "name": "Pharmacie Vidal",
+   "address": "404 bd de la Grande Ceinture (A.Sebaa) El Gantour",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.597267546909,
+   "longitude": -7.5446672833977,
+   "coordinatesSource": "source",
+   "phone": "+212522343218",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-vidal-s234780.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "casablanca-violette",
@@ -1520,6 +2926,43 @@
    "notes": [
     "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
    ]
+  },
+  {
+   "id": "casablanca-zeroual",
+   "name": "Pharmacie Zeroual",
+   "address": "lot. Anassi Bab Anassi II entree n°8 Gh6 n°74",
+   "city": "casablanca",
+   "district": null,
+   "latitude": 33.592373174466,
+   "longitude": -7.4962158104161,
+   "coordinatesSource": "source",
+   "phone": "+212522753264",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-zeroual-s235138.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-casablanca.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "el-jadida-bayane",
@@ -1977,6 +3420,302 @@
    ]
   },
   {
+   "id": "fes-falah",
+   "name": "Pharmacie Al Falah",
+   "address": "lotissement 3 n°129. al hadika1. route de meknès, a coté r.a.d.e.e.f. oued fes",
+   "city": "fes",
+   "district": null,
+   "latitude": 34.0554273,
+   "longitude": -5.0299973,
+   "coordinatesSource": "source",
+   "phone": "+212535631412",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-al-falah-s242685.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-fes.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "fes-bouramana",
+   "name": "Pharmacie Bouramana",
+   "address": "29 avenue khalid ibn walid. derb cristiani, a cote de l'école mekouar, bouramana",
+   "city": "fes",
+   "district": null,
+   "latitude": 34.0255559,
+   "longitude": -4.9972012,
+   "coordinatesSource": "source",
+   "phone": "+212535733320",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-bouramana-s242346.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-fes.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "fes-jnane-ain-chkef",
+   "name": "Pharmacie Jnane Ain Chkef",
+   "address": "arrondissement ain chef. lotissement jnane1",
+   "city": "fes",
+   "district": null,
+   "latitude": 33.953036,
+   "longitude": -5.0279555,
+   "coordinatesSource": "source",
+   "phone": "+212535967050",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-jnane-ain-chkef-s247023.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-fes.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "fes-kamal",
+   "name": "Pharmacie Kamal",
+   "address": "numéro 12 rue blad saadani. sehb al ward. a cote du terminus 53",
+   "city": "fes",
+   "district": null,
+   "latitude": 34.0570314,
+   "longitude": -4.9567256,
+   "coordinatesSource": "source",
+   "phone": "+212535762065",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-kamal-s166061.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-fes.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "fes-avenir",
+   "name": "Pharmacie L'avenir",
+   "address": "n°122 lot. taoufik lmerja",
+   "city": "fes",
+   "district": null,
+   "latitude": 34.0303318,
+   "longitude": -5.0435377,
+   "coordinatesSource": "source",
+   "phone": "+212535728299",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-l-avenir-s103859.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-fes.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "fes-oxygene",
+   "name": "Pharmacie Oxygène",
+   "address": "cité 2 rue tariq al moqadassa dher lmahraz",
+   "city": "fes",
+   "district": null,
+   "latitude": 34.034698486328,
+   "longitude": -5.0161900520325,
+   "coordinatesSource": "source",
+   "phone": "+212611706272",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-oxygene-s238349.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-fes.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "kenitra-sante",
+   "name": "Pharmacie la Santé",
+   "address": "lotiss. Ibtissam n°22",
+   "city": "kenitra",
+   "district": null,
+   "latitude": 34.257382181779,
+   "longitude": -6.6162060426398,
+   "coordinatesSource": "source",
+   "phone": "+212537305529",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-la-sante-s238425.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-kenitra.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "kenitra-omnia",
+   "name": "Pharmacie Omnia",
+   "address": "678, hay Saknia, Al wafae 5",
+   "city": "kenitra",
+   "district": null,
+   "latitude": 34.228166847865,
+   "longitude": -6.5501298120164,
+   "coordinatesSource": "source",
+   "phone": "+212537315435",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-omnia-s236861.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-kenitra.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
    "id": "khouribga-21-aout",
    "name": "Pharmacie 21 Août",
    "address": "rue 21 Août bloc D n°3",
@@ -2010,6 +3749,43 @@
    "notes": [
     "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
    ]
+  },
+  {
+   "id": "khouribga-khouadria",
+   "name": "Pharmacie Al Khouadria",
+   "address": "Al Khouadria H bloc 1 n°16",
+   "city": "khouribga",
+   "district": null,
+   "latitude": 32.88076,
+   "longitude": -6.919979,
+   "coordinatesSource": "source",
+   "phone": "+212523495894",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-al-khouadria-s237061.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-khouribga.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "khouribga-albouchra",
@@ -2152,6 +3928,43 @@
    ]
   },
   {
+   "id": "khouribga-ibn-khaldoune",
+   "name": "Pharmacie Ibn Khaldoune",
+   "address": "lotiss. Nakhla rue Ecalyptus C4",
+   "city": "khouribga",
+   "district": null,
+   "latitude": 32.89652777778,
+   "longitude": -6.924961111111,
+   "coordinatesSource": "source",
+   "phone": "+212523563046",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-ibn-khaldoune-s100585.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-khouribga.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
    "id": "khouribga-ibn-sina",
    "name": "Pharmacie Ibn Sina",
    "address": "318 bd Palestine hay ElQods I",
@@ -2187,6 +4000,265 @@
    ]
   },
   {
+   "id": "khouribga-irfane",
+   "name": "Pharmacie Irfane",
+   "address": "Rte Al Khatawate lotiss Al Hamraa n°12",
+   "city": "khouribga",
+   "district": null,
+   "latitude": 32.884311,
+   "longitude": -6.920099,
+   "coordinatesSource": "source",
+   "phone": "+212540007324",
+   "dutyDate": "2026-12-28",
+   "dutyType": "night",
+   "dutyLabel": "Garde de nuit",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-irfane-s237726.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-khouribga.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Nuit"
+     },
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "khouribga-rochdi",
+   "name": "Pharmacie Rochdi",
+   "address": "50 av. de l'Egypte lot. Errachaid",
+   "city": "khouribga",
+   "district": null,
+   "latitude": 32.892091787214,
+   "longitude": -6.8980861290527,
+   "coordinatesSource": "source",
+   "phone": "+212523567541",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-rochdi-s235527.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-khouribga.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "khouribga-yasser",
+   "name": "Pharmacie Yasser",
+   "address": "hay El Inbiate",
+   "city": "khouribga",
+   "district": null,
+   "latitude": 32.873982,
+   "longitude": -6.930547,
+   "coordinatesSource": "source",
+   "phone": "+212662796716",
+   "dutyDate": "2026-12-28",
+   "dutyType": "night",
+   "dutyLabel": "Garde de nuit",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-yasser-s236480.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-khouribga.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Nuit"
+     },
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "khouribga-zellaka",
+   "name": "Pharmacie Zellaka",
+   "address": "1541 bd Mohammed VI hay EL Qods",
+   "city": "khouribga",
+   "district": null,
+   "latitude": 32.89081944444,
+   "longitude": -6.930536111111,
+   "coordinatesSource": "source",
+   "phone": "+212523499335",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-zellaka-s238475.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-khouribga.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "nador-lotissement-sara",
+   "name": "Pharmacie Lotissement Sara",
+   "address": "quartier Arrid II rue 104",
+   "city": "nador",
+   "district": null,
+   "latitude": 35.15413333333,
+   "longitude": -2.932383333333,
+   "coordinatesSource": "source",
+   "phone": "+212536336076",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-lotissement-sara-s237840.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-nador.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "nador-taha-houssein",
+   "name": "Pharmacie Taha Houssein",
+   "address": "av Prince Héritier Sidi Mohamed",
+   "city": "nador",
+   "district": null,
+   "latitude": 35.15703333333,
+   "longitude": -2.985916666667,
+   "coordinatesSource": "source",
+   "phone": "+212536350017",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-taha-houssein-s237129.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-nador.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "nador-tizirine",
+   "name": "Pharmacie Tizirine",
+   "address": "souk Joutia Ouled Boutayeb sect. B",
+   "city": "nador",
+   "district": null,
+   "latitude": 35.179022443811,
+   "longitude": -2.9512380821228,
+   "coordinatesSource": "source",
+   "phone": "+212536605735",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-tizirine-s237841.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-nador.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
    "id": "oujda-dar-taliba",
    "name": "Pharmacie Dar Taliba",
    "address": "Dar Talib 1 2",
@@ -2200,8 +4272,8 @@
    "dutyType": "continuous",
    "dutyLabel": "Ouvert 24h/24",
    "hoursText": null,
-   "dutyStartDate": null,
-   "dutyEndDate": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
    "sources": [
     {
      "sourceId": "annuaire-gratuit",
@@ -2209,17 +4281,19 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-dar-taliba-s26837.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-oujda.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-28T06:04:36.731Z",
-     "historyMatch": null,
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
      "dutyType": "continuous",
      "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
-   ]
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "oujda-progres",
@@ -2235,8 +4309,8 @@
    "dutyType": "continuous",
    "dutyLabel": "Ouvert 24h/24",
    "hoursText": null,
-   "dutyStartDate": null,
-   "dutyEndDate": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
    "sources": [
     {
      "sourceId": "annuaire-gratuit",
@@ -2244,17 +4318,19 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-du-progres-s243624.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-oujda.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-28T06:04:36.731Z",
-     "historyMatch": null,
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
      "dutyType": "continuous",
      "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
-   ]
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "oujda-mrabet",
@@ -2270,8 +4346,8 @@
    "dutyType": "continuous",
    "dutyLabel": "Ouvert 24h/24",
    "hoursText": null,
-   "dutyStartDate": null,
-   "dutyEndDate": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
    "sources": [
     {
      "sourceId": "annuaire-gratuit",
@@ -2279,17 +4355,19 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-el-mrabet-s237593.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-oujda.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-28T06:04:36.731Z",
-     "historyMatch": null,
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
      "dutyType": "continuous",
      "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
-   ]
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "oujda-elyousr",
@@ -2305,8 +4383,8 @@
    "dutyType": "continuous",
    "dutyLabel": "Ouvert 24h/24",
    "hoursText": null,
-   "dutyStartDate": null,
-   "dutyEndDate": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
    "sources": [
     {
      "sourceId": "annuaire-gratuit",
@@ -2314,17 +4392,19 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-elyousr-s236021.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-oujda.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-28T06:04:36.731Z",
-     "historyMatch": null,
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
      "dutyType": "continuous",
      "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
-   ]
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "oujda-hay-toba",
@@ -2340,8 +4420,8 @@
    "dutyType": "continuous",
    "dutyLabel": "Ouvert 24h/24",
    "hoursText": null,
-   "dutyStartDate": null,
-   "dutyEndDate": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
    "sources": [
     {
      "sourceId": "annuaire-gratuit",
@@ -2349,17 +4429,167 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-hay-toba-s236024.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-oujda.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-28T06:04:36.731Z",
-     "historyMatch": null,
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
      "dutyType": "continuous",
      "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
-   ]
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "oujda-jawharat-hay-boustane",
+   "name": "Pharmacie Jawharat Hay El Boustane",
+   "address": "bd Cadi Ayad - Autre ville",
+   "city": "oujda",
+   "district": null,
+   "latitude": 34.6819602,
+   "longitude": -1.9001152,
+   "coordinatesSource": "source",
+   "phone": "+212536746706",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-jawharat-hay-el-boustane-s254439.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-oujda.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "oujda-manbae-rabie",
+   "name": "Pharmacie Manbae Rabie",
+   "address": "1 Rte Touissit Manzeh 1 Sahb Alkhayl",
+   "city": "oujda",
+   "district": null,
+   "latitude": 34.646655,
+   "longitude": -1.866449,
+   "coordinatesSource": "source",
+   "phone": "+212536543195",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-manbae-rabie-s254010.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-oujda.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "oujda-souk-mellilia",
+   "name": "Pharmacie Souk Mellilia",
+   "address": "1 Rte. Bouknadel",
+   "city": "oujda",
+   "district": null,
+   "latitude": 34.67825,
+   "longitude": -1.905133333333,
+   "coordinatesSource": "source",
+   "phone": "+212536680404",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-souk-mellilia-s238171.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-oujda.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "oujda-zone-industrielle",
+   "name": "Pharmacie Zone Industrielle",
+   "address": "rte d'Algérie bd Mohamed V",
+   "city": "oujda",
+   "district": null,
+   "latitude": 34.70466666667,
+   "longitude": -1.895666666667,
+   "coordinatesSource": "source",
+   "phone": "+212536708900",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-zone-industrielle-s242314.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-oujda.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "rabat-masjid",
@@ -2373,7 +4603,7 @@
    "phone": "+212537295809",
    "dutyDate": "2026-12-28",
    "dutyType": "continuous",
-   "dutyLabel": "Yacoub El Mansour (24h/24h)",
+   "dutyLabel": "Ouvert 24h/24",
    "hoursText": "24h/24",
    "dutyStartDate": "2026-12-28",
    "dutyEndDate": "2026-12-29",
@@ -2392,13 +4622,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Yacoub El Mansour (24h/24h)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-almasjid-s236154.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Planning publié à l’avance : à revérifier le jour même."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "rabat-ben-omar",
@@ -2431,13 +4674,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "Centre Ville (9h à 00h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-ben-omar-s57231.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Planning publié à l’avance : à revérifier le jour même."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "rabat-facultes",
@@ -2451,7 +4707,7 @@
    "phone": "+212537773440",
    "dutyDate": "2026-12-28",
    "dutyType": "continuous",
-   "dutyLabel": "Agdal 24h/24h",
+   "dutyLabel": "Ouvert 24h/24",
    "hoursText": "24h/24",
    "dutyStartDate": "2026-12-28",
    "dutyEndDate": "2026-12-29",
@@ -2470,13 +4726,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Agdal 24h/24h"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-des-facultes-s241410.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Planning publié à l’avance : à revérifier le jour même."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "rabat-amine",
@@ -2490,7 +4759,7 @@
    "phone": "+212537726932",
    "dutyDate": "2026-12-28",
    "dutyType": "continuous",
-   "dutyLabel": "Akkari-Ocean-Orangers 24h/24h",
+   "dutyLabel": "Ouvert 24h/24",
    "hoursText": "24h/24",
    "dutyStartDate": "2026-12-28",
    "dutyEndDate": "2026-12-29",
@@ -2509,13 +4778,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Akkari-Ocean-Orangers 24h/24h"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-elamine-s237194.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Planning publié à l’avance : à revérifier le jour même."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "rabat-fatima-zahraa",
@@ -2523,13 +4805,13 @@
    "address": "Bloc 5 n 814 hay linbiat jbl raissi",
    "city": "rabat",
    "district": "Takadoum & Souissi",
-   "latitude": 33.988,
-   "longitude": -6.818,
-   "coordinatesSource": "district",
+   "latitude": 33.9914968,
+   "longitude": -6.8120636,
+   "coordinatesSource": "source",
    "phone": "+212537758973",
    "dutyDate": "2026-12-28",
    "dutyType": "continuous",
-   "dutyLabel": "Takadoum & Souissi (24h/24h)",
+   "dutyLabel": "Ouvert 24h/24",
    "hoursText": "24h/24",
    "dutyStartDate": "2026-12-28",
    "dutyEndDate": "2026-12-29",
@@ -2548,13 +4830,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Takadoum & Souissi (24h/24h)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-fatima-zahraa-s251578.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Planning publié à l’avance : à revérifier le jour même."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "rabat-orchidee",
@@ -2562,13 +4857,13 @@
    "address": "Centre Commercial Aswak Assalam, A l'intérieur de Aswak Assalam devant l'accueil",
    "city": "rabat",
    "district": "Hay Riad",
-   "latitude": 33.95688,
-   "longitude": -6.877675,
-   "coordinatesSource": "district",
+   "latitude": 34.0218454,
+   "longitude": -6.8408929,
+   "coordinatesSource": "source",
    "phone": "+212537716381",
    "dutyDate": "2026-12-28",
    "dutyType": "continuous",
-   "dutyLabel": "Hay Riad 24h/24h",
+   "dutyLabel": "Ouvert 24h/24",
    "hoursText": "24h/24",
    "dutyStartDate": "2026-12-28",
    "dutyEndDate": "2026-12-29",
@@ -2587,13 +4882,137 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Hay Riad 24h/24h"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-l-039-orchidee-s254041.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-rabat.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Planning publié à l’avance : à revérifier le jour même."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
+  },
+  {
+   "id": "safi-alandalous",
+   "name": "Pharmacie AlAndalous",
+   "address": "160, rue Omar , ElQors",
+   "city": "safi",
+   "district": null,
+   "latitude": 32.27448333333,
+   "longitude": -9.24205,
+   "coordinatesSource": "source",
+   "phone": "+212524651577",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-alandalous-s237971.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-safi.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "safi-alimane",
+   "name": "Pharmacie Alimane",
+   "address": "Jnane Zitoune rue 16 n°104 bis",
+   "city": "safi",
+   "district": null,
+   "latitude": 32.298157263665,
+   "longitude": -9.2193130934792,
+   "coordinatesSource": "source",
+   "phone": "+212524624788",
+   "dutyDate": "2026-12-28",
+   "dutyType": "night",
+   "dutyLabel": "Garde de nuit",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-alimane-s235591.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-safi.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Nuit"
+     },
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "safi-aljamiaa",
+   "name": "Pharmacie Aljamiaa",
+   "address": "lotissement Ibn Rochd",
+   "city": "safi",
+   "district": null,
+   "latitude": 32.3271524,
+   "longitude": -9.2610624,
+   "coordinatesSource": "source",
+   "phone": "+212526030507",
+   "dutyDate": "2026-12-28",
+   "dutyType": "night",
+   "dutyLabel": "Garde de nuit",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-aljamiaa-s254712.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-safi.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Nuit"
+     },
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "safi-centrale",
@@ -2631,6 +5050,43 @@
    ]
   },
   {
+   "id": "safi-charadi",
+   "name": "Pharmacie Charadi",
+   "address": "259 av. Ibn Battouta Azib Draï",
+   "city": "safi",
+   "district": null,
+   "latitude": 32.29376666667,
+   "longitude": -9.221633333333,
+   "coordinatesSource": "source",
+   "phone": "+212524622204",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-charadi-s241998.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-safi.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
    "id": "safi-hammou",
    "name": "Pharmacie Hammou",
    "address": "1592 hay Diour Jdad lot 2",
@@ -2664,6 +5120,80 @@
    "notes": [
     "Garde publiée dans la liste du jour, absente de l’historique de la fiche."
    ]
+  },
+  {
+   "id": "safi-karim",
+   "name": "Pharmacie Karim",
+   "address": "158 Chahid Aboulifa Jnane Colomb II",
+   "city": "safi",
+   "district": null,
+   "latitude": 32.3118,
+   "longitude": -9.22885,
+   "coordinatesSource": "source",
+   "phone": "+212524667305",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-karim-s235630.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-safi.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "safi-khalil",
+   "name": "Pharmacie Khalil",
+   "address": "37 av des Far",
+   "city": "safi",
+   "district": null,
+   "latitude": 32.2805,
+   "longitude": -9.234733333333,
+   "coordinatesSource": "source",
+   "phone": "+212524610551",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-khalil-s241999.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-safi.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "safi-lamine",
@@ -2806,6 +5336,43 @@
    ]
   },
   {
+   "id": "safi-skalli",
+   "name": "Pharmacie Skalli",
+   "address": "hay Mohammadi n° 2048",
+   "city": "safi",
+   "district": null,
+   "latitude": 32.278106,
+   "longitude": -9.232207,
+   "coordinatesSource": "source",
+   "phone": "+212524623248",
+   "dutyDate": "2026-12-28",
+   "dutyType": "night",
+   "dutyLabel": "Garde de nuit",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2027-01-03",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-skalli-s235588.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-safi.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2027-01-03",
+      "label": "Garde Nuit"
+     },
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
    "id": "sale-abid",
    "name": "Pharmacie Abid",
    "address": "قطاع د رقم 11 قرب بيم. أمام شركة, سانديكو القديمة وقرب شركة الروكاني",
@@ -2836,13 +5403,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "Hay Arrahma (9h à 00h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-abid-s238862.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Planning publié à l’avance : à revérifier le jour même."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "sale-hayat",
@@ -2856,7 +5436,7 @@
    "phone": "+212537808401",
    "dutyDate": "2026-12-28",
    "dutyType": "continuous",
-   "dutyLabel": "Hay Essalam 24h/24h",
+   "dutyLabel": "Ouvert 24h/24",
    "hoursText": "24h/24",
    "dutyStartDate": "2026-12-28",
    "dutyEndDate": "2026-12-29",
@@ -2875,13 +5455,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Hay Essalam 24h/24h"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-al-hayat-s241589.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Planning publié à l’avance : à revérifier le jour même."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "sale-centrale",
@@ -2914,13 +5507,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "Sala El Jadida (9h à 00h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-centrale-s237202.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Planning publié à l’avance : à revérifier le jour même."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "sale-docteur-hilal",
@@ -2934,7 +5540,7 @@
    "phone": "+212537868778",
    "dutyDate": "2026-12-28",
    "dutyType": "continuous",
-   "dutyLabel": "El Mazza Sidi Abdellah 24h/24h",
+   "dutyLabel": "Ouvert 24h/24",
    "hoursText": "24h/24",
    "dutyStartDate": "2026-12-28",
    "dutyEndDate": "2026-12-29",
@@ -2953,12 +5559,27 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "El Mazza Sidi Abdellah 24h/24h"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-docteur-hilal-s252724.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
+   "confidenceLevel": "high",
    "notes": [
-    "Planning publié à l’avance : à revérifier le jour même."
+    "Numéros de téléphone différents selon les sources."
    ]
   },
   {
@@ -3012,7 +5633,7 @@
    "phone": "+212537864757",
    "dutyDate": "2026-12-28",
    "dutyType": "continuous",
-   "dutyLabel": "Tabriquet 24h/24h",
+   "dutyLabel": "Ouvert 24h/24",
    "hoursText": "24h/24",
    "dutyStartDate": "2026-12-28",
    "dutyEndDate": "2026-12-29",
@@ -3031,13 +5652,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Tabriquet 24h/24h"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-elmamounia-s237252.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Planning publié à l’avance : à revérifier le jour même."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "sale-elkharras",
@@ -3051,7 +5685,7 @@
    "phone": "+212530384838",
    "dutyDate": "2026-12-28",
    "dutyType": "continuous",
-   "dutyLabel": "Sala El Jadida (24h/24h)",
+   "dutyLabel": "Ouvert 24h/24",
    "hoursText": "24h/24",
    "dutyStartDate": "2026-12-28",
    "dutyEndDate": "2026-12-29",
@@ -3070,13 +5704,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Sala El Jadida (24h/24h)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-elkharras-s253806.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Planning publié à l’avance : à revérifier le jour même."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "sale-kamar",
@@ -3090,7 +5737,7 @@
    "phone": "+212651520998",
    "dutyDate": "2026-12-28",
    "dutyType": "continuous",
-   "dutyLabel": "Al Mohit Abouab Sala 24h/24h",
+   "dutyLabel": "Ouvert 24h/24",
    "hoursText": "24h/24",
    "dutyStartDate": "2026-12-28",
    "dutyEndDate": "2026-12-29",
@@ -3109,13 +5756,546 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "Al Mohit Abouab Sala 24h/24h"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-kamar-s249101.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
+   "confidenceLevel": "high",
    "notes": [
-    "Planning publié à l’avance : à revérifier le jour même."
+    "Numéros de téléphone différents selon les sources."
    ]
+  },
+  {
+   "id": "sefrou-rachad",
+   "name": "Pharmacie Rachad",
+   "address": "rue Errachad",
+   "city": "sefrou",
+   "district": null,
+   "latitude": 33.838359,
+   "longitude": -4.82254,
+   "coordinatesSource": "source",
+   "phone": "+212535662603",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-rachad-s235901.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sefrou.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "sefrou-setti-massaouda",
+   "name": "Pharmacie Setti Massaouda",
+   "address": "134 bd Moulay Ismail",
+   "city": "sefrou",
+   "district": null,
+   "latitude": 33.831279,
+   "longitude": -4.834921,
+   "coordinatesSource": "source",
+   "phone": "+212535660672",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-setti-massaouda-s235892.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sefrou.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "sefrou-sidi-lahcen-lyoussi",
+   "name": "Pharmacie Sidi Lahcen Lyoussi",
+   "address": "281 derb El Miter",
+   "city": "sefrou",
+   "district": null,
+   "latitude": 33.828331063601,
+   "longitude": -4.8348592360763,
+   "coordinatesSource": "source",
+   "phone": "+212535660429",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-sidi-lahcen-lyoussi-s235889.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sefrou.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "sefrou-zahrat-jabal",
+   "name": "Pharmacie Zahrat Al Jabal",
+   "address": "1 Massay q.i.",
+   "city": "sefrou",
+   "district": null,
+   "latitude": 33.817726,
+   "longitude": -4.828977,
+   "coordinatesSource": "source",
+   "phone": "+212535969784",
+   "dutyDate": "2026-12-28",
+   "dutyType": "night",
+   "dutyLabel": "Garde de nuit",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-zahrat-al-jabal-s235938.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sefrou.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Nuit"
+     },
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "selouane-alosra",
+   "name": "Pharmacie AlOsra",
+   "address": "Place AlMassira",
+   "city": "selouane",
+   "district": null,
+   "latitude": 35.07103,
+   "longitude": -2.94159,
+   "coordinatesSource": "source",
+   "phone": "+212536609081",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-alosra-s236061.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-selouane.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "selouane-essaada",
+   "name": "Pharmacie Essaada",
+   "address": "hay Essaada n°110 B3",
+   "city": "selouane",
+   "district": null,
+   "latitude": 35.06785,
+   "longitude": -2.93145,
+   "coordinatesSource": "source",
+   "phone": "+212536609214",
+   "dutyDate": "2026-12-28",
+   "dutyType": "continuous",
+   "dutyLabel": "Ouvert 24h/24",
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-essaada-s236063.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-selouane.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-faraj-rahrah",
+   "name": "Pharmacie Al Faraj Rahrah",
+   "address": "quartier rahrah (en face école abi houraira et forêt rahrah), 90040 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7652271,
+   "longitude": -5.86281,
+   "coordinatesSource": "source",
+   "phone": "+212539377416",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-al-faraj-rahrah-s243767.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-moustakbal",
+   "name": "Pharmacie Al Moustakbal",
+   "address": "3, route de rabat, complexe al moustakbal, résidence al moustakbal, bloc a, 90100 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7337263,
+   "longitude": -5.8685768,
+   "coordinatesSource": "source",
+   "phone": "+212539313142",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-al-moustakbal-s243235.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-anfas",
+   "name": "Pharmacie Anfas",
+   "address": "route de malabata, près hotel ibis, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7729146,
+   "longitude": -5.7814645,
+   "coordinatesSource": "source",
+   "phone": "+212539301185",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-anfas-s245266.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-aouama-gharbia",
+   "name": "Pharmacie Aouama Gharbia",
+   "address": "700, avenue kods, aouama gharbia, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.726042,
+   "longitude": -5.8037513,
+   "coordinatesSource": "source",
+   "phone": "+212539956236",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-aouama-gharbia-s97208.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-bait-makdiss",
+   "name": "Pharmacie Bait Al Makdiss",
+   "address": "route sidi driss, hay el mers, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7385659,
+   "longitude": -5.8319933,
+   "coordinatesSource": "source",
+   "phone": "+212539314011",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-bait-al-makdiss-s237422.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-hay-bouhout",
+   "name": "Pharmacie Hay Bouhout",
+   "address": "23, rue abdelkhalek toress, hay bouhout, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7553657,
+   "longitude": -5.805477,
+   "coordinatesSource": "source",
+   "phone": "+212539950087",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-hay-bouhout-s164918.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-hay-rayhane",
+   "name": "Pharmacie Hay Rayhane",
+   "address": "iqama al-rayhan derrière ibrahim al-khalil. la première orbite à gauche après ramban masnana, 90100 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.7497416,
+   "longitude": -5.8527393,
+   "coordinatesSource": "source",
+   "phone": "+212539386416",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-hay-rayhane-s252437.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
+  },
+  {
+   "id": "tanger-taj-eddine",
+   "name": "Pharmacie Taj Eddine",
+   "address": "en face de marjan market, branes, 90000 tanger - maroc",
+   "city": "tanger",
+   "district": null,
+   "latitude": 35.76627,
+   "longitude": -5.834936,
+   "coordinatesSource": "source",
+   "phone": "+212550113906",
+   "dutyDate": "2026-12-28",
+   "dutyType": "day",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-28",
+   "dutyEndDate": "2026-12-29",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-taj-eddine-s253562.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-tanger.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "temara-famille",
@@ -3129,7 +6309,7 @@
    "phone": "+212537600690",
    "dutyDate": "2026-12-28",
    "dutyType": "continuous",
-   "dutyLabel": "El Massira (24h/24h)",
+   "dutyLabel": "Ouvert 24h/24",
    "hoursText": "24h/24",
    "dutyStartDate": "2026-12-28",
    "dutyEndDate": "2026-12-29",
@@ -3148,13 +6328,26 @@
      },
      "dutyType": "continuous",
      "dutyLabel": "El Massira (24h/24h)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-de-la-famille-s237470.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour et Nuit"
+     },
+     "dutyType": "continuous",
+     "dutyLabel": "Ouvert 24h/24"
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Planning publié à l’avance : à revérifier le jour même."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "temara-jardins-oudayas",
@@ -3226,13 +6419,26 @@
      },
      "dutyType": "day",
      "dutyLabel": "El Guich Oudaya (9h à 23h00)"
+    },
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-rim-s241532.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
+     "sourcePublishedAt": "2026-12-28",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
+     "historyMatch": {
+      "start": "2026-12-28",
+      "end": "2026-12-29",
+      "label": "Garde Jour"
+     },
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
-   "confidenceLevel": "low",
-   "notes": [
-    "Planning publié à l’avance : à revérifier le jour même."
-   ]
+   "confidenceLevel": "high",
+   "notes": []
   },
   {
    "id": "tetouan-2000",

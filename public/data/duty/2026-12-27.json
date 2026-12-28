@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generatedAt": "2026-12-28T06:04:36.731Z",
+ "generatedAt": "2026-12-28T16:24:54.449Z",
  "records": [
   {
    "id": "ain-aouda-15-novembre",
@@ -518,7 +518,7 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-almahatta-s236049.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-nador.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-28T06:04:36.731Z",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
      "historyMatch": {
       "start": "2026-12-27",
       "end": "2026-12-28",
@@ -555,7 +555,7 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-bouyzarzar-s236042.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-nador.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-28T06:04:36.731Z",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
      "historyMatch": {
       "start": "2026-12-27",
       "end": "2026-12-28",
@@ -1487,7 +1487,7 @@
    "phone": "+212537809821",
    "dutyDate": "2026-12-27",
    "dutyType": "continuous",
-   "dutyLabel": "Bettana 24h/24h",
+   "dutyLabel": "Ouvert 24h/24",
    "hoursText": "24h/24",
    "dutyStartDate": "2026-12-27",
    "dutyEndDate": "2026-12-28",
@@ -1513,7 +1513,7 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-el-khemis-s241443.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-28T06:04:36.731Z",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
      "historyMatch": {
       "start": "2026-12-27",
       "end": "2026-12-28",
@@ -1758,14 +1758,14 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-boudarham-2-s249038.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sefrou.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-28T06:04:36.731Z",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
      "historyMatch": {
       "start": "2026-12-27",
       "end": "2026-12-28",
       "label": "Garde Jour"
      },
-     "dutyType": "day",
-     "dutyLabel": "Garde de jour"
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
@@ -1858,7 +1858,7 @@
    "phone": "+212611262805",
    "dutyDate": "2026-12-27",
    "dutyType": "night",
-   "dutyLabel": null,
+   "dutyLabel": "Garde de nuit",
    "hoursText": null,
    "dutyStartDate": "2026-12-27",
    "dutyEndDate": "2026-12-28",
@@ -1869,14 +1869,14 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-route-de-boulmane-s236465.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sefrou.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-28T06:04:36.731Z",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
      "historyMatch": {
       "start": "2026-12-27",
       "end": "2026-12-28",
       "label": "Garde Nuit"
      },
-     "dutyType": null,
-     "dutyLabel": null
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
     }
    ],
    "verificationStatus": "confirmed",
@@ -2928,14 +2928,14 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-jardins-des-oudayas-s236257.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
      "sourcePublishedAt": "2026-12-28",
-     "lastCheckedAt": "2026-12-28T06:04:36.731Z",
+     "lastCheckedAt": "2026-12-28T16:24:54.449Z",
      "historyMatch": {
       "start": "2026-12-27",
       "end": "2026-12-28",
       "label": "Garde Jour"
      },
-     "dutyType": "day",
-     "dutyLabel": "Garde de jour"
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
