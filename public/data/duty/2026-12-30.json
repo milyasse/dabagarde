@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "generatedAt": "2026-12-29T23:27:54.338Z",
+ "generatedAt": "2026-12-30T00:57:19.954Z",
  "records": [
   {
    "id": "ain-aouda-hilal",
@@ -157,6 +157,43 @@
    "notes": [
     "Planning publié à l’avance : à revérifier le jour même."
    ]
+  },
+  {
+   "id": "ben-guerir-oum-achraf",
+   "name": "Pharmacie Oum Achraf",
+   "address": "137 jnane el kheir, près de clinique rhamna",
+   "city": "ben-guerir",
+   "district": null,
+   "latitude": 32.2350017,
+   "longitude": -7.9507694,
+   "coordinatesSource": "source",
+   "phone": "+212687073378",
+   "dutyDate": "2026-12-30",
+   "dutyType": "night",
+   "dutyLabel": null,
+   "hoursText": null,
+   "dutyStartDate": "2026-12-30",
+   "dutyEndDate": "2026-12-31",
+   "sources": [
+    {
+     "sourceId": "annuaire-gratuit",
+     "sourceName": "annuaire-gratuit.ma",
+     "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-oum-achraf-s243868.html",
+     "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-ben-guerir.html",
+     "sourcePublishedAt": "2026-12-30",
+     "lastCheckedAt": "2026-12-30T00:57:19.954Z",
+     "historyMatch": {
+      "start": "2026-12-30",
+      "end": "2026-12-31",
+      "label": "Garde Nuit"
+     },
+     "dutyType": null,
+     "dutyLabel": null
+    }
+   ],
+   "verificationStatus": "confirmed",
+   "confidenceLevel": "medium",
+   "notes": []
   },
   {
    "id": "kenitra-golf",
