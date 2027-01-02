@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generatedAt": "2027-01-02T02:38:26.311Z",
+ "generatedAt": "2027-01-02T11:20:16.082Z",
  "records": [
   {
    "id": "ain-aouda-dakar",
@@ -516,7 +516,7 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-principale-s241667.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-kenitra.html",
      "sourcePublishedAt": "2027-01-02",
-     "lastCheckedAt": "2027-01-02T02:38:26.311Z",
+     "lastCheckedAt": "2027-01-02T11:20:16.082Z",
      "historyMatch": {
       "start": "2027-01-01",
       "end": "2027-01-02",
@@ -590,7 +590,7 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-almahatta-s236049.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-nador.html",
      "sourcePublishedAt": "2027-01-02",
-     "lastCheckedAt": "2027-01-02T02:38:26.311Z",
+     "lastCheckedAt": "2027-01-02T11:20:16.082Z",
      "historyMatch": {
       "start": "2027-01-01",
       "end": "2027-01-02",
@@ -1325,7 +1325,7 @@
    "phone": "+212537800874",
    "dutyDate": "2027-01-01",
    "dutyType": "continuous",
-   "dutyLabel": "EL Karia & My Ismail 24h/24h",
+   "dutyLabel": "Ouvert 24h/24",
    "hoursText": "24h/24",
    "dutyStartDate": "2027-01-01",
    "dutyEndDate": "2027-01-02",
@@ -1351,7 +1351,7 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-moulay-ismail-s241897.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sale.html",
      "sourcePublishedAt": "2027-01-02",
-     "lastCheckedAt": "2027-01-02T02:38:26.311Z",
+     "lastCheckedAt": "2027-01-02T11:20:16.082Z",
      "historyMatch": {
       "start": "2027-01-01",
       "end": "2027-01-02",
@@ -1440,14 +1440,14 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-al-amal-s235885.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sefrou.html",
      "sourcePublishedAt": "2027-01-02",
-     "lastCheckedAt": "2027-01-02T02:38:26.311Z",
+     "lastCheckedAt": "2027-01-02T11:20:16.082Z",
      "historyMatch": {
       "start": "2027-01-01",
       "end": "2027-01-02",
       "label": "Garde Nuit"
      },
-     "dutyType": null,
-     "dutyLabel": null
+     "dutyType": "night",
+     "dutyLabel": "Garde de nuit"
     }
    ],
    "verificationStatus": "confirmed",
@@ -1477,14 +1477,14 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-boudarham-2-s249038.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sefrou.html",
      "sourcePublishedAt": "2027-01-02",
-     "lastCheckedAt": "2027-01-02T02:38:26.311Z",
+     "lastCheckedAt": "2027-01-02T11:20:16.082Z",
      "historyMatch": {
       "start": "2027-01-01",
       "end": "2027-01-02",
       "label": "Garde Jour"
      },
-     "dutyType": "day",
-     "dutyLabel": "Garde de jour"
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
@@ -1551,14 +1551,14 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-rachad-s235901.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sefrou.html",
      "sourcePublishedAt": "2027-01-02",
-     "lastCheckedAt": "2027-01-02T02:38:26.311Z",
+     "lastCheckedAt": "2027-01-02T11:20:16.082Z",
      "historyMatch": {
       "start": "2027-01-01",
       "end": "2027-01-02",
       "label": "Garde Jour"
      },
-     "dutyType": "day",
-     "dutyLabel": "Garde de jour"
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
@@ -1588,14 +1588,14 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-setti-massaouda-s235892.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sefrou.html",
      "sourcePublishedAt": "2027-01-02",
-     "lastCheckedAt": "2027-01-02T02:38:26.311Z",
+     "lastCheckedAt": "2027-01-02T11:20:16.082Z",
      "historyMatch": {
       "start": "2027-01-01",
       "end": "2027-01-02",
       "label": "Garde Jour"
      },
-     "dutyType": "day",
-     "dutyLabel": "Garde de jour"
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
@@ -1625,14 +1625,14 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-sidi-lahcen-lyoussi-s235889.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-sefrou.html",
      "sourcePublishedAt": "2027-01-02",
-     "lastCheckedAt": "2027-01-02T02:38:26.311Z",
+     "lastCheckedAt": "2027-01-02T11:20:16.082Z",
      "historyMatch": {
       "start": "2027-01-01",
       "end": "2027-01-02",
       "label": "Garde Jour"
      },
-     "dutyType": "day",
-     "dutyLabel": "Garde de jour"
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
@@ -1699,7 +1699,7 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-des-bougies-s246559.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-selouane.html",
      "sourcePublishedAt": "2027-01-02",
-     "lastCheckedAt": "2027-01-02T02:38:26.311Z",
+     "lastCheckedAt": "2027-01-02T11:20:16.082Z",
      "historyMatch": {
       "start": "2027-01-01",
       "end": "2027-01-02",
@@ -2528,14 +2528,14 @@
      "sourceUrl": "https://www.annuaire-gratuit.ma/pharmacies/pharmacie-dakar-s241188.html",
      "listingUrl": "https://www.annuaire-gratuit.ma/pharmacie-garde-temara.html",
      "sourcePublishedAt": "2027-01-02",
-     "lastCheckedAt": "2027-01-02T02:38:26.311Z",
+     "lastCheckedAt": "2027-01-02T11:20:16.082Z",
      "historyMatch": {
       "start": "2027-01-01",
       "end": "2027-01-02",
       "label": "Garde Jour et Nuit"
      },
-     "dutyType": "continuous",
-     "dutyLabel": "Ouvert 24h/24"
+     "dutyType": null,
+     "dutyLabel": null
     }
    ],
    "verificationStatus": "confirmed",
